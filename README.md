@@ -216,6 +216,11 @@ does nothing, a call only a phone heard waits for the computer to hear it too, a
 cut to neither. Off by default where music, a congregation or several talkers could call cameras by mistake, and
 switched on or off for each kind of event on the Sound page.
 
+**The mixing desk, live.** New, and waiting for its first mixer: an audio node beside the mixing desk sends every
+channel of the desk to the manager as it plays (eighteen for a Midas MR18), and the Sound page shows each channel's
+level, whether anything was lost on the way, and how far the mixer's clock drifts. It is the first step towards a
+stream mix made from the desk's own channels that sounds like the room.
+
 **Voice zoom calls.** "Close up", "zoom in", "pull back": the camera on air zooms, gliding on the phone and handing over to
 its telephoto on the way, and the director holds the shot. A band can give it a cue of its own that nobody sings ("camera,
 close on me") for a performer to call a tighter shot themselves. Your own phrases are caught by a quick phrase spotter
@@ -475,6 +480,12 @@ has its file too: the relay keeps the stream the camera itself serves, untouched
 setting of their own, off until chosen, since they take disk space.
 **Record** and **Stop** wait for the programme, which runs a few seconds behind, so the file starts and ends with what
 was happening as they were pressed, and recipe steps are marked where the file shows them.
+
+**Every mixer channel, after the show (new; tried on made-up recordings only).** With an audio node recording the
+mixer's channels, one command fetches them and lines them up with the programme recording by their sound, the
+mixer's clock drift taken out and any lost sound put back as silence where it was lost. Each channel comes out as a
+24-bit BWF whose timecode matches the edit, with a REAPER session and the gaps marked, or as one Matroska file of
+the picture and every channel, ready to remix the show.
 
 ## Adding a phone
 
