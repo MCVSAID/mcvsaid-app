@@ -216,10 +216,13 @@ does nothing, a call only a phone heard waits for the computer to hear it too, a
 cut to neither. Off by default where music, a congregation or several talkers could call cameras by mistake, and
 switched on or off for each kind of event on the Sound page.
 
-**The mixing desk, live.** New, and waiting for its first mixer: an audio node beside the mixing desk sends every
-channel of the desk to the manager as it plays (eighteen for a Midas MR18), and the Sound page shows each channel's
-level, whether anything was lost on the way, and how far the mixer's clock drifts. It is the first step towards a
-stream mix made from the desk's own channels that sounds like the room.
+**The mixing desk, live, and on air.** New, and waiting for its first mixer: an audio node beside the mixing desk
+sends every channel of the desk to the manager as it plays (eighteen for a Midas MR18), and the Sound page shows each
+channel's level, whether anything was lost on the way, and how far the mixer's clock drifts. The desk can lead the
+programme's sound, with each channel's level set by hand (or the board's own stereo stream mix taken as it is), timed
+to the picture by the clocks so that voices fall with the mouths, and falling back to the cameras' microphones by
+itself if the desk's sound goes missing, before the stream hears the gap. It is the first step towards a stream mix
+made from the desk's own channels that sounds like the room.
 
 **Voice zoom calls.** "Close up", "zoom in", "pull back": the camera on air zooms, gliding on the phone and handing over to
 its telephoto on the way, and the director holds the shot. A band can give it a cue of its own that nobody sings ("camera,
@@ -659,8 +662,8 @@ on the camera network.
 
 ![The Operate page: Tracking, Auto zoom and Whole picture for every camera, and the same switches on each camera's tile](docs/screenshots/28-operate.png)
 
-The commands were worked out from Hohem's own app, so a firmware update could change them. (In the demonstration,
-Stage Right is on a gimbal; its pictures are drawn, so nothing moves.)
+Gimbal control is MCVSAID's own and is not supported by Hohem, so a firmware update could change it. (In the
+demonstration, Stage Right is on a gimbal; its pictures are drawn, so nothing moves.)
 
 <br clear="right">
 
@@ -699,10 +702,9 @@ camera even when the network or the production computer has a bad moment.
 **Managed from the dashboard (experimental, in development).** The camera app finds the cooler clamped to its phone
 and controls it over Bluetooth: the fan mode chosen on the phone's card, **its lights kept off** so they never show in
 a shot or a reflection, and the cooler's temperature and fan speed shown beside the phone's own, with the Temperatures
-page listing each cooler and the readiness check warning if one goes missing. It speaks the cooler's own Bluetooth
-commands, which were worked out from Black Shark's app rather than published by Black Shark, so a firmware update could
-change them; only the MagCooler 5 Pro has been tried. Close Black Shark's app while the camera app is in charge: only
-one of them can hold the cooler at a time.
+page listing each cooler and the readiness check warning if one goes missing. This control is MCVSAID's own and
+is not supported by Black Shark, so a firmware update could change it; only the MagCooler 5 Pro has been tried.
+Close Black Shark's app while the camera app is in charge: only one of them can hold the cooler at a time.
 
 **Chargers on smart plugs.** The USB charger hubs for coolers and gimbals can sit on TP-Link Tapo smart plugs, switched on
 and off from the dashboard's Power page, which also shows whether each is on and whether it answers, and which gimbals and
@@ -862,3 +864,6 @@ to approach 40 GB (that reading includes OBS's canvas and recording and whatever
 Found a security problem? Please report it privately to **security@mcvsaid.com**, never in a public issue.
 
 *NDI® is a registered trademark of Vizrt NDI AB.*
+
+*Other product names belong to their owners. MCVSAID is independent of the makers of the cameras, gimbals,
+coolers, plugs and software it works with, and is not affiliated with or endorsed by them.*

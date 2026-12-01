@@ -6,9 +6,9 @@ MCVSAID, the MultiCam Video Stream AI Director, turns the cameras you choose int
 rig: flagship Android phones for a few hundred dollars used, phones on low-cost gimbals, and network PTZ cameras
 with up to 30x optical zoom. You pick each camera for the shot and the budget rather than for one maker, and the same
 manager keeps them in time, matches their colour and cuts between them. One local computer runs MCVSAID,
-and an optional AI director can choose the shots by watching each moment before it airs. There is no cloud and no
-subscription: the cameras, the director and the recordings stay on your own computer, and your footage goes only where
-you stream it.
+and an optional AI director can choose the shots by watching each moment before it airs. It needs no cloud service:
+the cameras, the director and the recordings stay on your own computer, and your footage goes only where you stream
+it. The beta is free.
 
 Most phone multicam tools stop once the feeds reach a switcher. Most auto-directors either choose shots from audio
 levels alone or work only with their own cameras. MCVSAID covers the whole chain, for phones and PTZ cameras
@@ -47,7 +47,7 @@ be blurred on the phone itself, before any picture leaves it.
 - **An AI director that watches every camera before the audience does**, and takes notes in plain English.
 - **Mount the phones once.** Set them up, match their colour, update and fix them from a browser.
 - **Everyone logs in as themselves:** each person has a role, and an administrator can raise, lower or change it.
-- **Your show, your computer:** no cloud, no subscription, and your footage goes only where you stream it. MCVSAID
+- **Your show, your computer:** no cloud service is needed, and your footage goes only where you stream it. MCVSAID
   goes online by itself only to check for updates, from GitHub; otherwise only to fetch what you ask for, such as an
   AI model or a recipe page.
 - **The AI's cut is a starting point.** Keep each camera's own file and the edit, and re-cut the show yourself.
@@ -315,7 +315,7 @@ The comparison below is based on the public pages linked under [References](#ref
 | Remote phone management and self-healing | Yes | No | Remote settings | Not applicable | Not applicable |
 | Heat forecasting and cooler control | Yes | No | No | No | No |
 | Per-camera files, EDL and LUTs | Yes | Not stated | Per-phone files | Not stated | No |
-| Runs fully local, no subscription | Yes | No, monthly plan | Yes, free | App with a Pro plan | Yes, one-time licence |
+| Runs on your own computer, and the price | Yes, free in beta | No, monthly plan | Yes, free | App with a Pro plan | Yes, one-time licence |
 
 "Not stated" means the pages we reviewed don't mention the feature; it may still exist. Product names belong to their
 owners. Corrections are welcome at **hello@mcvsaid.com**.
@@ -329,8 +329,9 @@ owners. Corrections are welcome at **hello@mcvsaid.com**.
 - **Heat.** Recording on the phones while they stream ran them too hot to use in our tests without a cooler. Keep
   each camera's file on the computer instead, or try a cooler and test on your own phones first.
 - **Experimental parts.** Face blur can miss faces (small, turned, fast-moving or partly hidden), so don't rely on it
-  to hide anyone yet. Cooler and gimbal control use commands worked out from the makers' own apps, so a firmware
-  update could change them; only the Black Shark MagCooler 5 Pro and the Hohem iSteady X3 and MT3 have been tried. An
+  to hide anyone yet. Cooler and gimbal control is MCVSAID's own and is not supported by their makers, so a
+  firmware update could change it: leave a working one's firmware alone before a show. Only the Black Shark
+  MagCooler 5 Pro and the Hohem iSteady X3 and MT3 have been tried. An
   MT3's built-in AI tracker can be seen from the dashboard, but only started and stopped at the gimbal. Charger plug
   control works with Tapo plugs through their local login, which TP-Link has changed before; a firmware update could
   break it. Saved targets are for things that stay put: a camera doesn't follow the pot if it's moved.
@@ -375,3 +376,6 @@ owners. Corrections are welcome at **hello@mcvsaid.com**.
 - [Canon CR-N700](https://www.usa.canon.com/shop/p/cr-n700)
 
 *NDI® is a registered trademark of Vizrt NDI AB.*
+
+*Other product names belong to their owners. MCVSAID is independent of the makers of the cameras, gimbals,
+coolers, plugs and software it works with, and is not affiliated with or endorsed by them.*
