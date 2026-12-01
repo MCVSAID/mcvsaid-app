@@ -224,8 +224,11 @@ fader and a mute, with whether anything was lost on the way and how far the mixe
 only listens: nothing on the page changes the desk. The desk can lead the programme's sound, those faders and mutes
 making its mix (or the board's own stereo stream mix taken as it is), timed
 to the picture by the clocks so that voices fall with the mouths, and falling back to the cameras' microphones by
-itself if the desk's sound goes missing, before the stream hears the gap. It is the first step towards a stream mix
-made from the desk's own channels that sounds like the room.
+itself if the desk's sound goes missing, before the stream hears the gap. At sound check it can name the channels
+for you: while the band line-checks, it listens to each channel on its own and proposes what it carries (the kick,
+the snare, overheads, bass, a guitar, keys, a vocal, playback) with how sure it is, a name and colour, and the
+cameras that show it, applied only when you accept (tried on made-up sound only so far). It is the first step towards
+a stream mix made from the desk's own channels that sounds like the room.
 
 **Voice zoom calls.** "Close up", "zoom in", "pull back": the camera on air zooms, gliding on the phone and handing over to
 its telephoto on the way, and the director holds the shot. A band can give it a cue of its own that nobody sings ("camera,
