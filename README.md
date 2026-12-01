@@ -122,7 +122,8 @@ One line answers the question that matters before doors open: **is everything re
 from the computer (OBS, memory, processor, recording space, the camera network, the relay, the model) and from every
 camera (connection, clock, power, temperature, Wi-Fi, stream target, picture in OBS, frame rate, colour, sounds, its
 cooler), and names what
-needs attention, with what to do about it. Below it: the programme, what is on air, any camera or split screen one press
+needs attention, with what to do about it. The manager watches its own work too: if one of its background jobs (the
+director, the timing in OBS, the watchers) fails, the line says which, and the job is started again by itself. Below it: the programme, what is on air, any camera or split screen one press
 away, recording and streaming, starting and stopping every camera at once, and a heat outlook for the length of the
 show.
 
@@ -155,7 +156,7 @@ recognised on the production computer and nothing heard is kept. Pressing Record
 moves on by itself only while recording. The host can walk through it from their own tablet on the counter too: at
 `https://recipe.mcvsaid.local`, one step at a time in big type, the ingredients to tick off, timers for the times a step
 names, and Next and Back that move the director along, with buttons to show or hide the recipe on screen and pop the
-step's name up. When recording starts it brings up the ingredients first, ticks each as the host names it, and then
+step's name up (on a tablet the operator has set up once; anyone else on the Wi-Fi can only read it). When recording starts it brings up the ingredients first, ticks each as the host names it, and then
 moves on to the preparation and the first step; or as a prompter, the step alone in the biggest type, following as the host calls the steps out. A red
 REC says the show is being recorded, and an operator can start and stop the recording from there. In the kitchen the
 director puts two cameras side by side only when both show the step being cooked and something is happening in each,
