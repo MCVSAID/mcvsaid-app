@@ -218,9 +218,11 @@ cut to neither. Off by default where music, a congregation or several talkers co
 switched on or off for each kind of event on the Sound page.
 
 **The mixing desk, live, and on air.** New, and waiting for its first mixer: an audio node beside the mixing desk
-sends every channel of the desk to the manager as it plays (eighteen for a Midas MR18), and the Sound page shows each
-channel's level, whether anything was lost on the way, and how far the mixer's clock drifts. The desk can lead the
-programme's sound, with each channel's level set by hand (or the board's own stereo stream mix taken as it is), timed
+sends every channel of the desk to the manager as it plays (eighteen for a Midas MR18), and the Sound page shows it
+as a desk: a strip a channel with its name and colour, the cameras that show it (and which of them is on air), a meter, a clip light that stays lit until it is cleared, a
+fader and a mute, with whether anything was lost on the way and how far the mixer's clock drifts in a line above. It
+only listens: nothing on the page changes the desk. The desk can lead the programme's sound, those faders and mutes
+making its mix (or the board's own stereo stream mix taken as it is), timed
 to the picture by the clocks so that voices fall with the mouths, and falling back to the cameras' microphones by
 itself if the desk's sound goes missing, before the stream hears the gap. It is the first step towards a stream mix
 made from the desk's own channels that sounds like the room.
