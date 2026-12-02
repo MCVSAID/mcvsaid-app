@@ -227,7 +227,11 @@ to the picture by the clocks so that voices fall with the mouths, and falling ba
 itself if the desk's sound goes missing, before the stream hears the gap. At sound check it can name the channels
 for you: while the band line-checks, it listens to each channel on its own and proposes what it carries (the kick,
 the snare, overheads, bass, a guitar, keys, a vocal, playback) with how sure it is, a name and colour, and the
-cameras that show it, applied only when you accept (tried on made-up sound only so far). It is the first step towards
+cameras that show it, applied only when you accept (tried on made-up sound only so far). From then on each accepted
+channel tells the director when its instrument plays and who takes a solo, and the cameras can be asked what they see:
+the vision model suggests each one's *What it shows*, told the band's instruments, and accepting links each channel to
+the camera that shows it; with two guitarists, which camera shows whose channel is worked out by watching each picture
+move as each channel plays (new; not tried on a real band or concert pictures yet). It is the first step towards
 a stream mix made from the desk's own channels that sounds like the room.
 
 **Voice zoom calls.** "Close up", "zoom in", "pull back": the camera on air zooms, gliding on the phone and handing over to
@@ -351,7 +355,8 @@ it can pass over an empty or blurred shot before it airs. The director can also:
   pictures, boxes no person could fill and scenery the model keeps mistaking for a person are all refused;
 * use a camera's **telephoto lens** for tight shots, changing lens only while that camera is off air;
 * **cut to the camera the performer is looking at** (on a Mac, with Apple's Vision framework; off unless chosen);
-* **listen** to the programme sound to favour the camera on the instrument that is to the fore;
+* **listen** to the programme sound to favour the camera on the instrument that is to the fore, or, once the mixing
+  desk's channels are accepted at sound check, hear each instrument from its own channel (new);
 * show the **crowd camera** when the crowd is lively and the stage is quiet.
 
 Without a model it can rotate through the cameras on a timer, or leave the choice to a person.
