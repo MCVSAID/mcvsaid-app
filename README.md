@@ -456,7 +456,7 @@ the flashes both see. The Calibrate page at the PC follows along. A run left hal
 put away) is picked up where it was or ended from the phone, and never keeps the next one from starting.
 
 **Before the show, one list says what is lined up.** The same page gathers what the manager already knows and says of
-each thing that it is ready, needs doing (and what to do) or cannot be told: each camera's lip sync and whether
+each thing that it is ready, needs doing (and what to do) or cannot be told: first whether OBS itself is open and answering, with a **Start OBS** button when it is closed, so a closed OBS is never found out part way through a check; each camera's lip sync and whether
 anything has moved it since it was measured (the manager measures it again by itself from the room's sound, or at a button), the programme measured since its sound was last changed, the programme
 mix's timing, each network camera timed against a phone and its input volume, each camera's colour match and whether
 its white balance, its exposure or the light on the stage changed since, whether OBS has each camera's sound with its picture, the camera relay on the manager's release, and any camera that dropped its connection in the last hour, with the reason it gave. On the phone, the **Pre-show
