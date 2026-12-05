@@ -141,9 +141,11 @@ camera.
 **Cooking** treats the food as the star as much as the cook: the board while hands cut, the stovetop while something is
 in the pan, the oven while its door is open, the plate at the end, with the kitchen's own sounds pointing to the busy
 station. Load a recipe from a web page or pasted text on its own **Recipe** page and the director follows its
-preparation and steps, makes sure each step's key station is seen, marks the steps in the recording, and can show the
-recipe, a QR code to it and step captions in OBS: always, at moments (after Record starts, as each step begins, at the
-end) or only when asked, with each step's details in its pop-up if you like, in time with the programme. Every step is
+preparation and steps, gives each step's station a lift in the model's ratings as the step begins (a weight that
+fades, never a forced cut, so the most interesting shot stays in the mix), marks the steps in the recording, and can
+show the recipe, a QR code to it and step captions in OBS: always, at moments (after Record starts, as each step
+begins, at the end) or only when asked, the steps listed with the one being cooked picked out as each step begins,
+with its details if you like, in time with the programme. Every step is
 listed with its time and key shots; go to any step, mark it done or skipped, and undo; **Edit steps** lets you change,
 add, delete and drag steps into order, before or during the show, and **Edit as text** opens the whole recipe,
 ingredients and equipment too. **Prep for the show** turns long steps into short ones the cook can call out, one action
@@ -175,8 +177,8 @@ recipe.
 themselves just by looking into the front camera: a new look ends the called shot's hold, once it has run a few seconds.
 After a short look into a camera, looking away goes back to the shot before, unless the camera they looked into is
 still the best picture (they are still talking, or looking down at the work). With a host, the gaze is quicker: it cuts
-to them just before they turn to the camera, and a glance away no longer cuts away and straight back. The recipe's own
-key shots wait for the host too.
+to them just before they turn to the camera, and a glance away no longer cuts away and straight back. The step's camera
+comes up while the host looks at theirs only when the model rates it clearly the better picture.
 
 **The programme's sound levelled by itself.** A phone across a room hears a voice quietly. Switched on, the manager
 turns each camera heard in the programme up (or down) in OBS until its loud moments peak near a set level: slowly,
