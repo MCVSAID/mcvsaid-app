@@ -606,7 +606,7 @@ to the gimbal over Bluetooth, so nothing else is needed: no extra box or cable, 
 * **Aim it.** Hold an arrow on the camera's card and it turns, at the speed chosen; let go and it eases to a stop. If
   the page closes or the network drops, it stops by itself within half a second.
 * **Let it follow.** Choose **Follow → the most prominent face** and the phone finds faces in its own picture and keeps
-  that face a little above the middle, turning the gimbal calmly, at a **Calm, Normal or Quick** pace, or quicker wide and calmer zoomed in. Someone who turns
+  that face a little above the middle, turning the gimbal calmly, easing into and out of each turn rather than in jolts, at a **Calm, Normal or Quick** pace, or quicker wide and calmer zoomed in. Someone who turns
   away or walks too far for their face to be found is still followed **by their body**, and someone who walks out of the
   side of the shot is followed on round that way to meet them coming back in; lose them altogether and it **searches**,
   zooming out and swinging wider each way until it finds them again. Zoomed in, the top of the head keeps its room. Touch an arrow and you have it
