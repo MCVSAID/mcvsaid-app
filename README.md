@@ -149,15 +149,17 @@ add, delete and drag steps into order, before or during the show, and **Edit as 
 ingredients and equipment too. **Prep for the show** turns long steps into short ones the cook can call out, one action
 each ("grind the beans"), keeping the full wording as each step's details, checks that a camera covers every step, and
 lists what to say for each, to rehearse. With spoken cues on (Standard or Plus AI), the cook says "let's see that
-recipe" (and "hide the recipe"), "step two", or a step in the recipe's words or their own ("let's make the sauce"),
-forward or back, or calls out an ingredient,
+recipe" (and "hide the recipe"), "step two", "next step" or "on to the next one", forward or back, or calls out an
+ingredient,
 and the recipe, the step or the ingredient's line goes on screen while the AI keeps directing the shots; speech is
-recognised on the production computer and nothing heard is kept. Pressing Record starts the recipe afresh, and it
-moves on by itself only while recording. The host can walk through it from their own tablet on the counter too: at
-`https://recipe.mcvsaid.local`, one step at a time in big type, the ingredients to tick off, timers for the times a step
+recognised on the production computer and nothing heard is kept. Reading a step out does not move it on: a step
+moves when the host calls it, taps Next, or the operator moves it (the director can follow by itself too, if chosen).
+Pressing Record starts the recipe afresh. The host reads it from their own tablet on the counter like a teleprompter,
+off the programme: at `https://recipe.mcvsaid.local`, the step being cooked and every ingredient on the screen at once,
+never scrolled, the words as large as fit; the ingredients to tick off, timers for the times a step
 names, and Next and Back that move the director along, with buttons to show or hide the recipe on screen and pop the
 step's name up (on a tablet the operator has set up once; anyone else on the Wi-Fi can only read it). When recording starts it brings up the ingredients first, ticks each as the host names it, and then
-moves on to the preparation and the first step; or as a prompter, the step alone in the biggest type, following as the host calls the steps out. A red
+moves on to the preparation and the first step; or as a prompter, the step and the ingredients in the biggest type that fits, following as the host calls the steps out. A red
 REC says the show is being recorded, and an operator can start and stop the recording from there. In the kitchen the
 director puts two cameras side by side only when both show the step being cooked and something is happening in each,
 and never for long: no more half a screen of crackers waiting while the pot boils.
