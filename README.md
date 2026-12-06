@@ -215,7 +215,7 @@ if either is off.
 **Voice shot calls.** In Cooking and Creator Studio the host can call a shot aloud: "cut to the overhead", "show the
 stove", "wide shot". The director cuts to that camera just as the call reaches the programme, together with any zoom
 asked for, and holds it before choosing again by itself. Each camera
-answers to its name, what it shows and phrases you give it, after a call word ("cut to", "let's take a look at",
+answers to its name, what it shows (each word of which you can switch off for it) and phrases you give it, after a call word ("cut to", "let's take a look at",
 or words of your own for each kind of event); a name in passing, a question or "don't cut to the stove"
 does nothing, a call only a phone heard waits for the computer to hear it too, and two cameras called in one breath
 cut to neither. Off by default where music, a congregation or several talkers could call cameras by mistake, and
