@@ -153,7 +153,7 @@ each ("grind the beans"), keeping the full wording as each step's details, check
 lists what to say for each, to rehearse. With spoken cues on (Standard or Plus AI), the cook says "let's see that
 recipe" (and "hide the recipe"), "step two", "next step" or "on to the next one", forward or back, or calls out an
 ingredient,
-and the recipe, the step or the ingredient's line goes on screen while the AI keeps directing the shots; speech is
+and the recipe, the step or the ingredient's line goes on screen (ingredients named together stacked) while the AI keeps directing the shots; speech is
 recognised on the production computer and nothing heard is kept. Reading a step out does not move it on: a step
 moves when the host calls it, taps Next, or the operator moves it (the director can follow by itself too, if chosen).
 Pressing Record starts the recipe afresh. The host reads it from their own tablet on the counter like a teleprompter,
@@ -506,6 +506,23 @@ has its file too: the relay keeps the stream the camera itself serves, untouched
 setting of their own, off until chosen, since they take disk space.
 **Record** and **Stop** wait for the programme, which runs a few seconds behind, so the file starts and ends with what
 was happening as they were pressed, and recipe steps are marked where the file shows them.
+
+**Social cuts, made by the AI after the show (new; tried on one real cooking show).** One press turns a finished
+cooking show (or podcast, panel, service or creator video) into a cut for social media: one unbroken run with nothing
+skipped, every word at normal speed and the waiting fast-forwarded, with a ▶▶ badge saying how fast and a word on what
+is happening ("Baking"), and the show's own recipe card and step captions as the programme showed them, its ingredient lines at the words that name them.
+It comes in two versions: the full one, and a short one that keeps at normal speed only what must be said, each
+ingredient and step of the recipe where the cook says it, and says what it covers. Each comes 16:9 and 9:16, with the
+subtitles in an `.srt` beside it. The pictures come from each camera's own clean file, lined up with the programme by
+its pictures; the director's model finds where each step is said, names the waits and swaps an unreadable close-up
+for a clearer camera. A second pass with the whole show heard catches what the live director missed: "if we look at
+the oven" shows the oven as it is said and keeps it on while the bake is talked about, a call missed live is taken at its word, and quick glances back and forth are
+left out, so the cut can come out better than the livestream. Then you review and edit it in an editor laid out like an editing program's: a media bin, a source monitor
+to mark in and out points on any camera's own file, a program monitor playing the edit, and a multitrack timeline
+(V1 the cut's camera, V2 and V3 for your own clips over it, A1 the programme's sound and A2 your clips' sound,
+mixed), where a camera or a pace can be given to any stretch by dragging: what to check first is listed, each shot shows every
+camera's picture to choose from, and the short version's lines can be ticked or unticked; your choices are kept for every later cut.
+Everything runs on the production computer, after the show, never during one.
 
 **Every mixer channel, after the show (new; tried on made-up recordings only).** With an audio node recording the
 mixer's channels, one command fetches them and lines them up with the programme recording by their sound, the
