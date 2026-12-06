@@ -365,6 +365,14 @@ it can pass over an empty or blurred shot before it airs. The director can also:
 
 Without a model it can rotate through the cameras on a timer, or leave the choice to a person.
 
+**One switch says who is choosing** (new). On the Show page and Stage Shots, three buttons: **By hand**, **Rules**
+(timed rotation, whoever is talking, the safety rules) or **AI**. A badge at the top of every page says which is in
+charge: *AI choosing*, *AI starting…* while the model loads, *AI not answering* when its answers fail (the rules choose
+meanwhile), or *AI off*. While the show is recording or streaming and the AI could be choosing but is not, the badge
+flashes, and the Show page offers **Switch to AI** or **Not this show**. With the model on the same computer, it is
+stopped five minutes after the switch leaves AI, so its graphics memory is free for OBS, and loaded again (up to 90 s)
+when the switch goes back to AI or something else asks it.
+
 ### Scene Chat: guiding the director through the show
 
 ![Scene Chat beside the Show page: the wishes in force, the show's chat and the director's replies](docs/screenshots/24-scene-chat.png)
