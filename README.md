@@ -27,7 +27,7 @@ the others and gives it its colour reference: see [A network camera beside the p
 **New: lined up before doors open.** The **Pre-show calibration check** on one phone says what is ready, lets a
 **stage beacon** (a spare phone on a stand, two orbs glowing softly on its screen) settle every camera's lip sync it can, and walks you to the
 rest. Or press **Do what is due from the stage beacon** on the computer or a tablet, and nobody goes on stage at all:
-the beacon does what it can and lists the rest (tried in tests and the demo, not yet at a show). Colours are matched by what the cameras see, a network PTZ camera's own white balance and exposure included: see
+the beacon does what it can, asks about colours only at the end, and lists the rest (tried in tests and the demo, not yet at a show). Colours are matched by what the cameras see, a network PTZ camera's own white balance and exposure included: see
 [Colour that matches from phone to phone](#colour-that-matches-from-phone-to-phone).
 **Karaoke night.** Guests sign up from their phones with a QR code, the host calls up each singer, and the words
 go onto a screen facing them, lit as they are sung: see [Karaoke night](#karaoke-night-sign-up-from-a-phone-sing-to-the-screen).
@@ -156,6 +156,9 @@ ingredient,
 and the recipe, the step or the ingredient's line goes on screen (ingredients named together stacked) while the AI keeps directing the shots; speech is
 recognised on the production computer and nothing heard is kept. Reading a step out does not move it on: a step
 moves when the host calls it, taps Next, or the operator moves it (the director can follow by itself too, if chosen).
+Within the step called, the director follows its parts by itself (new): "Switch the oven off. Scatter the chips… Then
+spread the chocolate" is three parts, and the caption and the cameras it favours move on when the model sees the next,
+its station sounds busy, or the host says its verb ("spread"), never the step itself.
 Pressing Record starts the recipe afresh. The host reads it from their own tablet on the counter like a teleprompter,
 off the programme: at `https://recipe.mcvsaid.local`, the step being cooked and every ingredient on the screen at once,
 never scrolled, the words as large as fit; the ingredients to tick off, timers for the times a step
@@ -522,6 +525,8 @@ to mark in and out points on any camera's own file, a program monitor playing th
 (V1 the cut's camera, V2 and V3 for your own clips over it, A1 the programme's sound and A2 your clips' sound,
 mixed), where a camera or a pace can be given to any stretch by dragging: what to check first is listed, each shot shows every
 camera's picture to choose from, and the short version's lines can be ticked or unticked; your choices are kept for every later cut.
+And the cuts learn from your reviews: each shot you change is kept with what was said around it, and later cuts show the
+director's model the corrections most like the moment it is deciding, as examples, listed on the page for you to remove.
 Everything runs on the production computer, after the show, never during one.
 
 **Every mixer channel, after the show (new; tried on made-up recordings only).** With an audio node recording the
@@ -637,8 +642,9 @@ to the gimbal over Bluetooth, so nothing else is needed: no extra box or cable, 
 * **Let it follow.** Choose **Follow → the most prominent face** and the phone finds faces in its own picture and keeps
   that face a little above the middle, turning the gimbal calmly, easing into and out of each turn rather than in jolts, at a **Calm, Normal or Quick** pace, or quicker wide and calmer zoomed in. Someone who turns
   away or walks too far for their face to be found is still followed **by their body**, and someone who walks out of the
-  side of the shot is followed on round that way to meet them coming back in; lose them altogether and it **searches**,
-  zooming out and swinging wider each way until it finds them again. Zoomed in, the top of the head keeps its room. Touch an arrow and you have it
+  side of the shot is followed on round that way to meet them coming back in, as is someone who crouches or stands up
+  out of the top or bottom of it; lose them altogether and it **searches**, zooming out, looking first the way they
+  went and swinging wider each way until it finds them again, and if it does not, it looks again a little later. Zoomed in, the top of the head keeps its room. Touch an arrow and you have it
   for three seconds; then following carries on.
   Following, it zooms to keep them about waist up, in as they walk away and out as they come nearer, and it turns
   faster when they are close or walking towards it.
@@ -869,8 +875,9 @@ to approach 40 GB (that reading includes OBS's canvas and recording and whatever
   an hour per 4K camera (25 Mb/s), twice that until a recording's files are made. The readiness check works this out
   from the cameras' real rates.
 * **A wired gigabit network adapter** on the cameras' own network: six 4K cameras are about 150 Mb/s. Phones on USB-C
-  Ethernet adapters (with PoE, one cable for data and power) are steadier than on Wi-Fi at that rate. A separate
-  connection is needed for streaming out.
+  Ethernet adapters (with PoE, one cable for data and power) are steadier than on Wi-Fi at that rate. Phones on
+  Wi-Fi can ask for a longer SRT latency (500 to 2000 ms) to ride out interference without falling out of step, as
+  every camera is held to one delay. A separate connection is needed for streaming out.
 
 ## The camera app
 
