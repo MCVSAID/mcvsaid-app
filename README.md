@@ -288,7 +288,8 @@ automatically, and app updates roll out one unarmed camera at a time.
 ![Stage Shots: the cameras laid out as on the stage](docs/screenshots/04-stage-shots.png)
 
 The cameras laid out as they stand on the stage, by what they show, read from the back of the stage to the audience,
-with stage left and right as the performers have them. Press one to put it on air, or pick two for a split screen.
+with stage left and right as the performers have them. Press one to put it on air, or pick two to nine for a split screen: side by side, three columns, two over two, then
+rows of three. A split of three or more is made in OBS the first time you ask for it.
 A tight shot is a narrow button and the whole band a wide one, and a mark on each shows where its camera stands,
 which way it points and how wide it sees, and the room map's wedges are drawn across the stage behind the buttons.
 **Room view** puts the buttons on the room map's stage, among the cameras that film them.
@@ -387,7 +388,7 @@ drums") and they go on top of the brief, newest first, for the model's next look
 ("Cut to Keys: rated best by the model."). A newer wish about the same thing replaces the older, four at most are in
 force, each lasts 15 minutes unless cleared, and "clear" goes back to the brief. **Again**, under a wish you sent
 earlier, sends it once more without retyping. And when you want two cameras side by side now, not when the model
-agrees, type "split Keys and Drum Cam": that one is a command, and the split is on air at once. A pair you want side by side
+agrees, type "split Keys and Drum Cam" (or "split keys, drums and bass"): that one is a command, and the split is on air at once. A pair you want side by side
 whenever both are worth showing can be ticked under **Favoured split screens** on the Director page. On a tablet it opens over the page,
 on a phone it is a sheet from the bottom; it needs Standard or Plus AI, and keeps the show's chat until New show.
 
