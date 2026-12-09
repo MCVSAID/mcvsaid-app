@@ -205,6 +205,8 @@ manager finds it in both pictures and holds the network camera so the two show t
 the times stamped on the network camera's own NDI frames keep it there (new, and not yet tried through a show): the
 manager follows any change in its network's delay from one timing to the next, and its card says so. The
 beacon phones are managed from the dashboard: made a beacon or a camera again, tested, and watched for battery and heat.
+Tapped, a beacon shows a large running stopwatch instead, for a long test of the cameras facing it: every camera
+films the same time in every frame, so a dropped or held frame shows (new, not yet tried on a phone).
 Put the beacon on the room map and it can set a camera's lip sync from nothing, too, allowing for how far away it is.
 And with the programme mix it can set the mix's own timing before the show, with nobody back on stage: for about
 half a minute one camera is put on air and OBS records, then everything is put back (new: its first tries on real
