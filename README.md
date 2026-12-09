@@ -883,7 +883,9 @@ to approach 40 GB (that reading includes OBS's canvas and recording and whatever
 * **A wired gigabit network adapter** on the cameras' own network: six 4K cameras are about 150 Mb/s. Phones on USB-C
   Ethernet adapters (with PoE, one cable for data and power) are steadier than on Wi-Fi at that rate. Phones on
   Wi-Fi can ask for a longer SRT latency (500 to 2000 ms) to ride out interference without falling out of step, as
-  every camera is held to one delay. A separate connection is needed for streaming out.
+  every camera is held to one delay, moved by the difference the moment a phone comes back with another latency. A
+  camera that falls out of step while it is on air, in a split screen too, is put right there, its picture stopping
+  once for about a second and a half. A separate connection is needed for streaming out.
 
 ## The camera app
 
