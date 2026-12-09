@@ -230,7 +230,9 @@ switched on or off for each kind of event on the Sound page.
 **The mixing desk, live, and on air.** New, and waiting for its first mixer: an audio node beside the mixing desk
 sends every channel of the desk to the manager as it plays (eighteen for a Midas MR18), and the Sound page shows it
 as a desk: a strip a channel with its name and colour, the cameras that show it (and which of them is on air), a meter, a clip light that stays lit until it is cleared, a
-fader and a mute, with whether anything was lost on the way and how far the mixer's clock drifts in a line above. It
+fader and a mute, with whether anything was lost on the way and how far the mixer's clock drifts in a line above. With
+no second computer, the mixer's USB can be plugged into the production computer itself and captured there the same
+way, every channel kept while the show records (new, not yet tried with a mixer). It
 only listens: nothing on the page changes the desk. The desk can lead the programme's sound, those faders and mutes
 making its mix (or the board's own stereo stream mix taken as it is), timed
 to the picture by the clocks so that voices fall with the mouths, and falling back to the cameras' microphones by
@@ -533,8 +535,8 @@ And the cuts learn from your reviews: each shot you change is kept with what was
 director's model the corrections most like the moment it is deciding, as examples, listed on the page for you to remove.
 Everything runs on the production computer, after the show, never during one.
 
-**Every mixer channel, after the show (new; tried on made-up recordings only).** With an audio node recording the
-mixer's channels, one command fetches them and lines them up with the programme recording by their sound, the
+**Every mixer channel, after the show (new; tried on made-up recordings only).** With an audio node, or the
+production computer capturing the mixer's USB itself, recording the mixer's channels, one command fetches them and lines them up with the programme recording by their sound, the
 mixer's clock drift taken out and any lost sound put back as silence where it was lost. Each channel comes out as a
 24-bit BWF whose timecode matches the edit, with a REAPER session and the gaps marked, or as one Matroska file of
 the picture and every channel, ready to remix the show.
