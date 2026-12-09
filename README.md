@@ -102,7 +102,9 @@ be **dedicated phones, factory-reset and used for nothing else**: the app become
   never shows it. It says when the phone's camera took the picture, not when the phone had finished with it, so a
   phone that spends longer on its pictures is not left behind the others.
 * The **camera relay**, on by default, holds the look-ahead as compressed video rather than OBS holding it as pictures:
-  six 4K cameras took OBS from 11.0 GB of memory to 2.6 GB. It can also keep each camera's own file of a recording.
+  six 4K cameras took OBS from 11.0 GB of memory to 2.6 GB. It can also keep each camera's own file of a recording,
+  and (new, being tried) hold each camera from when its pictures were taken, so a moment of slow Wi-Fi costs a held
+  picture rather than leaving a camera behind the others.
 * The control connection is **encrypted and pinned** to the manager's certificate. Phones find the manager by its
   address or by a name on the local network.
 * Each camera's **stream is encrypted** with a passphrase of its own, which the manager hands to its phone over that
