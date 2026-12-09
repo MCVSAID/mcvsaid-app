@@ -99,7 +99,8 @@ be **dedicated phones, factory-reset and used for nothing else**: the app become
 * Each phone streams over **SRT**. It can also record its own full-quality copy, if it stays cool enough doing both;
   the production computer can instead keep every camera's stream itself, as it arrives.
 * Every picture carries a small **timing strip**, which the manager reads to line all the feeds up to the frame; OBS
-  never shows it.
+  never shows it. It says when the phone's camera took the picture, not when the phone had finished with it, so a
+  phone that spends longer on its pictures is not left behind the others.
 * The **camera relay**, on by default, holds the look-ahead as compressed video rather than OBS holding it as pictures:
   six 4K cameras took OBS from 11.0 GB of memory to 2.6 GB. It can also keep each camera's own file of a recording.
 * The control connection is **encrypted and pinned** to the manager's certificate. Phones find the manager by its
