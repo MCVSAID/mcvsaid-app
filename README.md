@@ -682,7 +682,7 @@ to the gimbal over Bluetooth, so nothing else is needed: no extra box or cable, 
   its shot.
 * **An MT3's own AI tracker** is shown on the card when it is tracking, and the arrows warn that they would fight it.
 * **Hung upside down** from a bar or truss: one tick turns both arrows round, and **Turn picture 180°** (for any phone
-  mounted upside down) turns the picture itself.
+  mounted upside down) turns the picture itself. A camera left with a portrait picture shows **Back to landscape**.
 * **Portrait or landscape, from the dashboard** (an X3): one button rolls the phone to portrait or to either
   landscape, and the camera turns its picture to match (a running camera is stopped for a few seconds and started
   again). It stays that way while the camera is aimed or follows someone. **Recentre**, the gimbal's **mode** (pan and
