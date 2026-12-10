@@ -123,8 +123,8 @@ If the manager stops answering, a banner says so and the state is greyed, so the
 
 One line answers the question that matters before doors open: **is everything ready?** It is worked out continuously
 from the computer (OBS, memory, processor, recording space, the camera network, the relay, the model) and from every
-camera (connection, clock, power, temperature, Wi-Fi, stream target, picture in OBS, frame rate, colour, sounds, its
-cooler), and names what
+camera (connection, clock, power, temperature, Wi-Fi, stream target, pieces of its stream lost on the way, picture in
+OBS, frame rate, colour, sounds, its cooler), and names what
 needs attention, with what to do about it. The manager watches its own work too: if one of its background jobs (the
 director, the timing in OBS, the watchers) fails, the line says which, and the job is started again by itself. Below it: the programme, what is on air, any camera or split screen one press
 away, recording and streaming, starting and stopping every camera at once, and a heat outlook for the length of the
@@ -194,7 +194,8 @@ not while nothing is heard, and with a limiter to catch the peaks.
 the others join it only while they are lined up with it, measured from the cameras' own streams, so nothing echoes. Or
 let it **follow the speaker**, opening only the microphone that hears them best. New, and still being tried: the
 **programme mix** keeps every phone's microphone in time with the leading one (each phone's clock runs a little
-fast or slow) and mixes them as one sound. **Lip sync** moves the sound against
+fast or slow) and mixes them as one sound, keeping its pace when a phone loses some of its sound on the way.
+**Lip sync** moves the sound against
 the picture, and **Calibrate sync** measures it for you: a phone or tablet flashes and beeps in front of the cameras,
 OBS records a few seconds of the programme, and each camera's sound is measured against its own picture and set to
 match, even a second and a half out. New, and still being tried: the manager also **measures it by itself, with no
@@ -484,7 +485,7 @@ the flashes both see. The Calibrate page at the PC follows along. A run left hal
 put away) is picked up where it was or ended from the phone, and never keeps the next one from starting.
 
 **Before the show, one list says what is lined up.** The same page gathers what the manager already knows and says of
-each thing that it is ready, needs doing (and what to do) or cannot be told: first whether OBS itself is open and answering, with a **Start OBS** button when it is closed, so a closed OBS is never found out part way through a check; each camera's lip sync and whether
+each thing that it is ready, needs doing (and what to do) or cannot be told: first whether OBS itself is open and answering, with a **Start OBS** button when it is closed, so a closed OBS is never found out part way through a check (and an OBS that has frozen, answering but no longer drawing pictures, is said across the top of every page, with what to do: quit it and open it again); each camera's lip sync and whether
 anything has moved it since it was measured (the manager measures it again by itself from the room's sound, or at a button), the programme measured since its sound was last changed, the programme
 mix's timing, each network camera timed against a phone and its input volume, each camera's colour match and whether
 its white balance, its exposure or the light on the stage changed since, whether OBS has each camera's sound with its picture, the camera relay on the manager's release, and any camera that dropped its connection in the last hour, with the reason it gave. On the phone, the **Pre-show
