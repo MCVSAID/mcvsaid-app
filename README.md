@@ -262,8 +262,9 @@ a stream mix made from the desk's own channels that sounds like the room.
 its telephoto on the way, and the director holds the shot. A band can give it a cue of its own that nobody sings ("camera,
 close on me") for a performer to call a tighter shot themselves. Your own phrases are caught by a quick phrase spotter
 the moment you finish saying them, a fifth of a second or so, with Whisper hearing everything else. A phrase that
-turns a camera, cuts to it or moves the recipe is acted on only once Whisper has heard it too, so a word the spotter
-only thinks it heard moves nothing.
+turns a camera, cuts to it or moves the recipe is acted on only once a second listener has heard it too, so a word the
+spotter only thinks it heard moves nothing: Whisper on the computer, or, on a phone that spots phrases itself, a
+second listener on the phone, which hears you as you speak rather than through the stream.
 
 **"Show the pot."** Aim a gimbal camera at the pot, zoom in and press **Save as target** on its card. Then "show the pot"
 swings it there and zooms, going on air once it has arrived so the swing isn't seen, and "back to me" puts it back as it
