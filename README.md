@@ -156,7 +156,8 @@ each ("grind the beans"), keeping the full wording as each step's details, check
 lists what to say for each, to rehearse. With spoken cues on (Standard or Plus AI), the cook says "let's see that
 recipe" (and "hide the recipe"), "step two", "next step" or "on to the next one", forward or back, or calls out an
 ingredient,
-and the recipe, the step or the ingredient's line goes on screen (ingredients named together stacked) while the AI keeps directing the shots; speech is
+and the recipe, the step or the ingredient's line goes on screen (ingredients named together stacked; a line comes up
+while the ingredients are gone over and in the steps that use it, not on a passing word) while the AI keeps directing the shots; speech is
 recognised on the production computer and nothing heard is kept. Reading a step out does not move it on: a step
 moves when the host calls it, taps Next, or the operator moves it (the director can follow by itself too, if chosen).
 Within the step called, the director follows its parts by itself (new): "Switch the oven off. Scatter the chips… Then
@@ -183,8 +184,14 @@ recipe.
 themselves just by looking into the front camera: a new look ends the called shot's hold, once it has run a few seconds.
 After a short look into a camera, looking away goes back to the shot before, unless the camera they looked into is
 still the best picture (they are still talking, or looking down at the work). With a host, the gaze is quicker: it cuts
-to them just before they turn to the camera, and a glance away no longer cuts away and straight back. The step's camera
-comes up while the host looks at theirs only when the model rates it clearly the better picture.
+to them just before they turn to the camera, and a glance away no longer cuts away and straight back. A look given to
+a gimbal camera just before it was turned to a saved target, or called back from one, is not cut to: the programme runs
+a few seconds behind, and would otherwise show that look after the camera has turned away (new, checked on a recorded
+show, not yet with a real gimbal). A step called
+while the host talks into their camera keeps the host on air: the step's camera comes up as they look away to the work,
+and stays a few seconds before a glance back can take it off. And while the host is talking, the director does not
+leave them for a camera where nothing is happening (a tray sitting untouched, however good it looks), unless that
+camera is the step's own, such as the oven through a bake (new, checked on a recorded show, not yet in a real kitchen).
 
 **The programme's sound levelled by itself.** A phone across a room hears a voice quietly. Switched on, the manager
 turns each camera heard in the programme up (or down) in OBS until its loud moments peak near a set level: slowly,
@@ -194,7 +201,9 @@ not while nothing is heard, and with a limiter to catch the peaks.
 the others join it only while they are lined up with it, measured from the cameras' own streams, so nothing echoes. Or
 let it **follow the speaker**, opening only the microphone that hears them best. New, and still being tried: the
 **programme mix** keeps every phone's microphone in time with the leading one (each phone's clock runs a little
-fast or slow) and mixes them as one sound, keeping its pace when a phone loses some of its sound on the way.
+fast or slow) and mixes them as one sound, keeping its pace when a phone loses some of its sound on the way. If OBS
+comes to play that mix late against the picture, the manager says so, with how late, and starts the mix afresh
+(by itself before the show; on one press during it). That check is new and not yet tried through a show.
 **Lip sync** moves the sound against
 the picture, and **Calibrate sync** measures it for you: a phone or tablet flashes and beeps in front of the cameras,
 OBS records a few seconds of the programme, and each camera's sound is measured against its own picture and set to
@@ -227,7 +236,7 @@ asked for, and holds it before choosing again by itself. Each camera
 answers to its name, what it shows (each word of which you can switch off for it) and phrases you give it, after a call word ("cut to", "let's take a look at",
 or words of your own for each kind of event); a name in passing, a question or "don't cut to the stove"
 does nothing, a call only a phone heard waits for the computer to hear it too, and two cameras called in one breath
-cut to neither. Off by default where music, a congregation or several talkers could call cameras by mistake, and
+cut to neither. A breath between the call word and the camera ("Let's take a look at… the stove top") still calls it. Off by default where music, a congregation or several talkers could call cameras by mistake, and
 switched on or off for each kind of event on the Sound page.
 
 **The mixing desk, live, and on air.** New, and waiting for its first mixer: an audio node beside the mixing desk
@@ -252,13 +261,17 @@ a stream mix made from the desk's own channels that sounds like the room.
 **Voice zoom calls.** "Close up", "zoom in", "pull back": the camera on air zooms, gliding on the phone and handing over to
 its telephoto on the way, and the director holds the shot. A band can give it a cue of its own that nobody sings ("camera,
 close on me") for a performer to call a tighter shot themselves. Your own phrases are caught by a quick phrase spotter
-the moment you finish saying them, a fifth of a second or so, with Whisper hearing everything else.
+the moment you finish saying them, a fifth of a second or so, with Whisper hearing everything else. A phrase that
+turns a camera, cuts to it or moves the recipe is acted on only once Whisper has heard it too, so a word the spotter
+only thinks it heard moves nothing.
 
 **"Show the pot."** Aim a gimbal camera at the pot, zoom in and press **Save as target** on its card. Then "show the pot"
 swings it there and zooms, going on air once it has arrived so the swing isn't seen, and "back to me" puts it back as it
 was, following you again. Each kind of event keeps its own targets, with other words for each if you like. Walked
 somewhere else? Say "and remember where we are" first, and "let's bring it back" returns there after the pot instead;
-"let's bring it back home" sends it to the home position you set.
+"let's bring it back home" sends it to the home position you set. A target saved at a station its camera is given
+answers to the station's words too: with the sauce pan saved on the stovetop camera, "let's take a look at the stove
+top" swings to the pan.
 
 ![The Recipe page: the step being cooked with Back, Next and Undo, and the preparation done, each step with its time and key shot](docs/screenshots/22-recipe.png)
 
@@ -347,7 +360,7 @@ How much AI helps is a choice for each installation, so a modest computer can st
 | Level | What it does | What it needs |
 | --- | --- | --- |
 | **No AI** (the default) | Shots by hand, from Stage Shots, by timed rotation, or switched to whoever is talking; the safety rules still cut away from a camera that fails | Nothing extra: no model is downloaded or run |
-| **Standard** | A vision model on the computer rates every camera, zooms in on and follows a performer, listens for the instrument to the fore, and can cut to the camera a performer looks at | About 7 GB of graphics memory: an Apple silicon Mac with 32 GB or more, or an NVIDIA card with 8 GB or more |
+| **Standard** | A vision model on the computer rates every camera, zooms in on and follows a performer, listens for the instrument to the fore, and can cut to the camera a performer looks at | About 7 GB of graphics memory: an Apple silicon Mac with 32 GB or more, or an NVIDIA card with 8 GB or more. About 4 GB with the smaller of the two models the manager can run |
 | **Plus** | Standard, and consenting performers recognised: stars given priority on any camera, cameras that follow a named performer, framed ten times a second by a fast person detector | Standard's, and a small person detector (YOLOX-s) |
 
 Choosing a level shows its set-up as steps, each checked live: a button for what the manager can do itself (download
@@ -362,7 +375,8 @@ sit in a fold, closed until you open it. The screenshot above shows the steps un
 
 ![Director page: how shots are chosen](docs/screenshots/06-director.png)
 
-Shots are chosen by a **vision model** running locally (any OpenAI-compatible server; llama.cpp with Qwen3-VL 8B here),
+Shots are chosen by a **vision model** running locally (any OpenAI-compatible server; llama.cpp with Qwen3-VL 8B here,
+or the smaller Qwen3-VL 4B, which costs OBS less on the same graphics chip and has not yet directed a real performance),
 guided by plain-language wishes ("stay on whoever is singing; the drums for fills"). A **look-ahead** holds the
 programme a few seconds behind real life, so the model sees each moment in the phones' own pictures before it airs and
 it can pass over an empty or blurred shot before it airs. The director can also:
@@ -377,6 +391,14 @@ it can pass over an empty or blurred shot before it airs. The director can also:
 
 Without a model it can rotate through the cameras on a timer, or leave the choice to a person.
 
+**A camera out of step stays off the programme** (new; tried in tests only, not yet on real cameras). On a Wi-Fi
+that loses packets, one camera's picture can slip a fraction of a second behind the others. The manager reads that
+from the timing in each picture, and while the director chooses the shots it does not cut to such a camera, takes
+it off air if it is on, lines it up off air and chooses it again once it reads in step. One camera always stays.
+When you choose the shots yourself it is only labelled, unless you ask for the swap: then it is announced ten
+seconds ahead, with a button to keep the camera on air. Each recording's log says how long any camera was on air
+out of step.
+
 **One switch says who is choosing** (new). On the Show page and Stage Shots, three buttons: **By hand**, **Rules**
 (timed rotation, whoever is talking, the safety rules) or **AI**. A badge at the top of every page says which is in
 charge: *AI choosing*, *AI starting…* while the model loads, *AI not answering* when its answers fail (the rules choose
@@ -384,6 +406,12 @@ meanwhile), or *AI off*. While the show is recording or streaming and the AI cou
 flashes, and the Show page offers **Switch to AI** or **Not this show**. With the model on the same computer, it is
 stopped five minutes after the switch leaves AI, so its graphics memory is free for OBS, and loaded again (up to 90 s)
 when the switch goes back to AI or something else asks it.
+
+**The model and OBS share the graphics chip, and the manager watches what that costs** (new). On a Mac with many 4K
+cameras and a 4K recording, a model asked without a pause can push OBS past the time a frame lasts. The manager reads
+OBS's own count of late frames, tells the seconds the model worked from the seconds it rested, and says on the Show
+page when the model's work is costing frames. Switched on (Director page), it then rests the model between its looks
+until the late frames are few again, and says so in the audit log. A computer with room is never slowed.
 
 ### Scene Chat: guiding the director through the show
 
@@ -626,6 +654,12 @@ Phones mounted out of reach have to keep going on their own:
   and by a phone that is on it but cannot reach the manager (after roaming between a router's access points, say).
 * **Battery protection.** A phone charging all show from its Ethernet hub holds its battery short of full, which keeps
   it cooler, where the phone has a charge limit.
+* **A charger that does not keep up.** A phone says it is charging whenever it is plugged in. The manager watches
+  each phone's battery level over time, and when one on power is still losing charge while it streams, its card
+  says how fast and how long it has left, in time to give it a stronger charger or cable.
+* **Something else using the computer.** The manager tells the show's own programs from everything else running on
+  the computer, and says so when another logged-in user's programs, or other programs of your own, take a good share
+  of the processor: which account, which program and how much, before the show and in the chat during it.
 * **Stepping down for heat.** A phone that Android says is getting hot looks for faces less often while following,
   then sends its stream at a lower bitrate, without a break in the picture, and comes back to full a minute after it
   has cooled. Its own recording, if it makes one, stops first, as before, so the stream survives.
@@ -672,8 +706,9 @@ to the gimbal over Bluetooth, so nothing else is needed: no extra box or cable, 
   camera sees now against the room it saw as its home was set, and finds home and every target by itself.
 * **Checked by what it sees**: after Home or a saved target, the camera's picture is matched against the room it saw
   when that spot was saved, and a degree or two of drift is turned off before it goes on air.
-* **Saved targets**: aim it at the pot and **Save as target**; "show the pot" turns and zooms it there, "back to me" puts
-  it back as it was. **Go** and **Back** on the card too.
+* **Saved targets**: aim it at the pot and **Save as target**; "show the pot" turns and zooms it there in one eased
+  move, as someone at the camera would reframe the shot, and "back to me" puts it back as it was. **Go** and **Back**
+  on the card too.
 
   <img src="docs/screenshots/29-gimbal-targets.png" alt="Saved targets on a gimbal camera's card in Cooking: the pot and the chopping board, each one press away">
 * **Tracking and zoom off, live**: switch the automatic tracking or the automatic zoom off for one camera from its card,
@@ -888,7 +923,8 @@ to approach 40 GB (that reading includes OBS's canvas and recording and whatever
   Wi-Fi can ask for a longer SRT latency (500 to 2000 ms) to ride out interference without falling out of step, as
   every camera is held to one delay, moved by the difference the moment a phone comes back with another latency. A
   camera that falls out of step while it is on air, in a split screen too, is put right there, its picture stopping
-  once for about a second and a half. A separate connection is needed for streaming out.
+  once for about a second and a half, or is kept off the programme until it is lined up again (new; tried in tests
+  only). A separate connection is needed for streaming out.
 
 ## The camera app
 
