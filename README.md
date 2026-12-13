@@ -336,7 +336,13 @@ Below it, a **room map** from above places and turns each
 camera and shows the wedge it sees, worked out from its lens and zoom, and the buttons can be moved and sized by hand.
 Expand the map over the whole window and the chosen camera's own picture sits beside it: press the stage's corners in
 the picture and the manager works out where that camera stands, how high, which way it points and how far it tilts,
-offered on the map to take or leave. A camera given a height and a tilt is drawn by what it really sees of the floor,
+offered on the map to take or leave. Or press nothing: **Find it on the map** matches the camera's picture against the
+set's map from photos (or the wide shot) and works out all of that, field of view too, saying how sure it is. A network
+PTZ camera found that way is asked its pan, tilt and zoom, and the map then follows it live as it turns and zooms
+(new, and not yet tried with a real camera at a real venue).
+Or let a camera phone place itself: mounted where it stands, its AR finds the
+floor, you mark the set's corners (on its screen, or on the picture it sends to the dashboard, with nobody at the
+phone), and it works out its own place, height, aim, tilt and field of view (new, and not yet tried on the phones). A camera given a height and a tilt is drawn by what it really sees of the floor,
 with a side view of it against a performer.
 Each kind of event can have **a set of its own** under the
 map: take a photo or two of the set with any phone, press four points on the floor round something you know the size
