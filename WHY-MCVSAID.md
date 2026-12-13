@@ -299,23 +299,24 @@ of a VX30M-Ultra, its Director View phone and one phone on a gimbal comes to abo
 
 ## How it compares
 
-The comparison below is based on the public pages linked under [References](#references), as of October 2026.
+The comparison below is based on each maker's own public pages, linked under [References](#references), as of
+December 2026.
 
-| Capability | MCVSAID | Switcher Studio | Blackmagic Camera (Android) | Mevo Multicam | Audio auto-switchers |
-| --- | --- | --- | --- | --- | --- |
-| Android phones as cameras | Yes, as a managed fleet | Yes, as sources | Yes | No, Mevo cameras only | Needs its own switcher |
-| Live switching | Yes, into OBS | Yes, by the operator | No | Yes | Yes, in vMix, ATEM or TriCaster |
-| Automatic shot choice | Vision model and rules | Not stated | No | Auto-director | Mic levels |
-| Sees the shot before it airs | Yes, look-ahead | No | No | Not stated | No |
-| Direction in plain language | Yes, Scene Chat, and shots called aloud | No | No | No | No |
-| Phones on gimbals, aimed and following | Yes, X3 and MT3, from the dashboard or by voice | No | No | Not applicable | No |
-| Network (NDI) PTZ cameras beside the phones | Yes, kept in time and colour-matched (experimental) | Not stated | No | No, Mevo cameras only | Yes, any camera the switcher takes |
-| Faces blurred on the camera | Yes, with the computer as backup | No | No | No | No |
-| Event-specific modes | 7 modes, karaoke included, plus Creator Studio | No | No | Not stated | Talk formats |
-| Remote phone management and self-healing | Yes | No | Remote settings | Not applicable | Not applicable |
-| Heat forecasting and cooler control | Yes | No | No | No | No |
-| Per-camera files, EDL and LUTs | Yes | Not stated | Per-phone files | Not stated | No |
-| Runs on your own computer, and the price | Yes, free in beta | No, monthly plan | Yes, free | App with a Pro plan | Yes, one-time licence |
+| Capability | MCVSAID | Switcher Studio | RECnGO | Blackmagic Camera | Mevo Studio | Virtual Video Director | YourDirectorAI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Android phones as cameras | Yes, as a managed fleet | Yes, as sources for an iPhone, iPad or Mac | Yes, with iPhones, up to 12 devices | Yes | No, Mevo cameras only | Needs its own switcher | Not stated |
+| Live switching | Yes, into OBS | Yes, by the operator | Yes, by the operator | Not by itself | Yes | Yes, in vMix, ATEM, OBS or TriCaster | Yes, in OBS, vMix and others |
+| Automatic shot choice | Vision model and rules | Not stated | Not stated | No | Auto-director | Who is speaking, from the microphones | Where one presenter is looking |
+| Sees the shot before it airs | Yes, look-ahead | No | Not stated | No | Not stated | No | Not stated |
+| Direction in plain language | Yes, Scene Chat, and shots called aloud, during the show | No | Not stated | No | No | Rules written in plain English beforehand | Not stated |
+| Phones on gimbals, aimed and following | Yes, X3 and MT3, from the dashboard or by voice | No | Not stated | No | Not applicable | No | Not stated |
+| Network (NDI) PTZ cameras beside the phones | Yes, kept in time and colour-matched (experimental) | Not stated | Not stated | No | No, Mevo cameras only | Yes, any camera the switcher takes | Not stated |
+| Faces blurred on the camera | Yes, with the computer as backup | No | Not stated | No | No | No | Not stated |
+| Event-specific modes | 7 modes, karaoke included, plus Creator Studio | No | Not stated | No | Not stated | Talk formats | One presenter |
+| Remote phone management and self-healing | Yes | No | Remote control, white balance and zoom | Remote settings | Not applicable | Not applicable | Not applicable |
+| Heat forecasting and cooler control | Yes | No | Not stated | No | No | No | Not applicable |
+| Per-camera files, EDL and LUTs | Yes | Not stated | Per-device files | Per-phone files | Per-camera files | No | Not stated |
+| Where it runs, and the price | Your own Mac or Linux computer; free in beta | An iPhone, iPad or Mac; Studio plan $540 a year | The phones; free for 2 cameras, every feature $19.99 for 7 days | The phones; free | A phone or tablet; free app with a Pro plan | Your own computer; a licence from $69 | Your own Windows computer; paid, with a free demo |
 
 "Not stated" means the pages we reviewed don't mention the feature; it may still exist. Product names belong to their
 owners. Corrections are welcome at **hello@mcvsaid.com**.
@@ -355,10 +356,12 @@ owners. Corrections are welcome at **hello@mcvsaid.com**.
 ## References
 
 - [MCVSAID demo dashboard](https://demo.mcvsaid.com/)
-- [Switcher Studio review (Dupple)](https://dupple.com/reviews/switcher-studio)
-- [Blackmagic Camera for Android 2.0 (AlternativeTo)](https://alternativeto.net/news/2025/1/blackmagic-camera-2-0-for-android-adds-multi-phone-control-extended-device-support-and-more)
-- [Mevo Multicam app](https://mevo.com/pages/multi-camera-app)
-- [Virtual Video Director](https://www.streamingvalley.nl/product/virtual-video-director-for-vmix-atem-and-tricaster/)
+- [Switcher Studio pricing and features](https://www.switcherstudio.com/pricing)
+- [RECnGO pricing and features](https://recngo.com/pricing/)
+- [Blackmagic Camera](https://www.blackmagicdesign.com/products/blackmagiccamera)
+- [Mevo Studio app](https://mevo.com/pages/multi-camera-app)
+- [Virtual Video Director](https://www.vvd.nz/)
+- [YourDirectorAI](https://ydai.pro/)
 - Used phone prices: Swappa's price guides for the [Galaxy S23](https://swappa.com/prices/samsung-galaxy-s23),
   [S23 Ultra](https://swappa.com/prices/samsung-galaxy-s23-ultra), [Pixel 8](https://swappa.com/prices/google-pixel-8),
   [Pixel 8 Pro](https://swappa.com/prices/google-pixel-8-pro) and [Pixel 9 Pro](https://swappa.com/prices/google-pixel-9-pro),

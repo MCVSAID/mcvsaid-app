@@ -24,6 +24,10 @@ performers.
 is its **Director View camera**: whoever the director wants is found in that picture, and that is the way the PTZ
 should turn, however far back they stand (checked against simulated cameras, not yet a real pair). The same phone times the PTZ against
 the others and gives it its colour reference: see [A network camera beside the phones](#a-network-camera-beside-the-phones).
+**New: no recording of nothing.** Press Record or Start stream while the programme's sound is set to come from a
+phone that is not streaming, or the camera on air has no picture, and nothing starts: the manager says what is
+missing, with buttons that put it right at a press (start that phone, put another camera on air, take the sound from
+another camera), and starts once nothing is in the way (tried in tests and with simulated cameras, not yet at a show).
 **New: lined up before doors open.** The **Pre-show calibration check** on one phone says what is ready, lets a
 **stage beacon** (a spare phone on a stand, two orbs glowing softly on its screen) settle every camera's lip sync it can, and walks you to the
 rest. Or press **Do what is due from the stage beacon** on the computer or a tablet, and nobody goes on stage at all:
@@ -158,7 +162,8 @@ recipe" (and "hide the recipe"), "step two", "next step" or "on to the next one"
 ingredient,
 and the recipe, the step or the ingredient's line goes on screen (ingredients named together stacked; a line comes up
 while the ingredients are gone over and in the steps that use it, not on a passing word) while the AI keeps directing the shots; speech is
-recognised on the production computer and nothing heard is kept. Reading a step out does not move it on: a step
+recognised on the production computer and nothing heard is kept. The recogniser is told the recipe's title and
+ingredients before it listens, and any words you add (names, the venue), so it spells them as you do (new). Reading a step out does not move it on: a step
 moves when the host calls it, taps Next, or the operator moves it (the director can follow by itself too, if chosen).
 Within the step called, the director follows its parts by itself (new): "Switch the oven off. Scatter the chips… Then
 spread the chocolate" is three parts, and the caption and the cameras it favours move on when the model sees the next,
