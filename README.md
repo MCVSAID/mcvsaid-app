@@ -343,6 +343,13 @@ map: take a photo or two of the set with any phone, press four points on the flo
 of, and it is straightened into a map from above, to scale (or measure the set with a camera phone's AR, which marks
 its corners in metres and needs nothing pressed: new, and not yet tried on the phones); or give a floor plan (a picture or a PDF), or start from a
 template (a kitchen's counter, stove and prep table, a podcast table with its microphones) and move the shapes.
+Give the shapes their heights (a stage a metre up, a drum riser on it, a counter, the lighting bars and the ceiling;
+the templates start with usual ones) and the gimbals are tilted to performers standing on the stage, not the floor
+below it. A camera phone's AR shows the height of a raised floor it is aimed at (new, and not yet tried on the
+phones). **The set in 3D** shows it all at its heights, to turn round, move and zoom: each camera where it stands with
+what it sees, on the floor and at head height, and a gimbal camera following its phone live. A fixed camera knocked on
+its stand since it was placed is noticed from its picture and said on the map, with nothing changed for you (new, and
+not yet tried with a real knock).
 
 ![The room map: each camera placed and turned, with the wedge it sees](docs/screenshots/04e-room-map.png)
 
