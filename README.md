@@ -348,7 +348,9 @@ Each kind of event can have **a set of its own** under the
 map: take a photo or two of the set with any phone, press four points on the floor round something you know the size
 of, and it is straightened into a map from above, to scale (or measure the set with a camera phone's AR, which marks
 its corners in metres and needs nothing pressed; or simply walk round it with a phone, which scans the floor, the walls
-and every counter, stage and riser at its height and proposes the whole set, to check and take: both new, and not yet
+and every counter, stage and riser at its height, L-shaped counters and walls hidden behind cabinets included, and
+proposes the whole set, sized exactly by a tape length if you give one, with the room itself drawn in 3D from the
+phone's depth as it was seen, to check and take: both new, and not yet
 tried on the phones); or give it **one photo of the set** and a depth model on the computer works out the whole set
 in 3D, with nobody walking round it: the stage, risers and counters with their heights, the ceiling, the map, and
 where the camera stood, sized by one length you know (new, and not yet tried on a real set); or give a floor plan (a
@@ -570,6 +572,17 @@ has its file too: the relay keeps the stream the camera itself serves, untouched
 setting of their own, off until chosen, since they take disk space.
 **Record** and **Stop** wait for the programme, which runs a few seconds behind, so the file starts and ends with what
 was happening as they were pressed, and recipe steps are marked where the file shows them.
+From the camera files the programme can also be made again afterwards with every camera in step to within a frame
+(`render-programme`): each camera's picture is placed by the moment the phone took it, read from the timing strip it
+draws, not by when it reached the computer. The **programme engine** (new) does the same live: a service beside the
+manager makes a 4K programme of its own as the show goes, with the same cuts, splits and zooms as OBS, every camera
+placed by when its picture was taken and one delay behind real life, so a camera whose Wi-Fi stalls freezes in place
+for a moment rather than falling behind, and records it beside OBS's recording to compare. Its programme carries the
+programme mix, placed by when the sound was taken on the same timeline as the picture, and a switch puts it on air:
+OBS then shows it as one source, picture and sound together, with the overlay above it, and OBS's own cameras are a
+click away as the fallback (not yet tried on air with the phones). The
+stage beacon measures how far each phone's clock is from the others' (light reaches every camera at once) so the
+engine can put each one right.
 
 **Social cuts, made by the AI after the show (new; tried on one real cooking show).** One press turns a finished
 cooking show (or podcast, panel, service or creator video) into a cut for social media: one unbroken run with nothing
@@ -674,6 +687,11 @@ Phones mounted out of reach have to keep going on their own:
 * **A frozen picture is revived.** If a phone stops producing pictures while its sound goes on, the app reopens the
   camera, then restarts the capture, by itself; the manager also rebuilds an OBS source that plays with no picture, and
   opens again one that plays its picture without its sound.
+* **A stream sent into nothing is restarted.** If the production computer moves to another address (its network
+  cable pulled and its Wi-Fi taking over, say), phones paired by name send their picture to the new address by
+  themselves, and the manager restarts any phone's stream that says it is streaming while nothing of it arrives
+  (new; not yet tried with phones). With the cable out and the computer's Wi-Fi on the camera network, System ›
+  Network offers the Wi-Fi with a button.
 * **The camera Wi-Fi is rejoined** by an armed phone that loses it (a router restarted, say), without anyone touching it,
   and by a phone that is on it but cannot reach the manager (after roaming between a router's access points, say).
 * **Battery protection.** A phone charging all show from its Ethernet hub holds its battery short of full, which keeps
