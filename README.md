@@ -20,6 +20,11 @@ people recording themselves, where you define the framings yourself. And it runs
 production wants: none at all, a vision model on the computer itself, or that model plus recognition of consenting
 performers.
 
+**New: Get ready, one press before a show.** It opens OBS, adds any camera scenes that are missing, starts every phone,
+lines up sound and picture from the [stage beacon](#live-music-worship-podcasts-panels-theatre-cooking), and lists what is left for a person. It starts no recording and no live
+stream, asks before the beacon makes its noise, and stops whenever you say. With six phones it took 80 seconds, and left
+their pictures within a few thousandths of a second of each other (tried with the programme engine; the beacon's sound
+and colour steps are not yet tried this way).
 **New: a Director View camera for a PTZ.** A phone fixed right beside a network PTZ camera, showing the whole stage,
 is its **Director View camera**: whoever the director wants is found in that picture, and that is the way the PTZ
 should turn, however far back they stand (checked against simulated cameras, not yet a real pair). The same phone times the PTZ against
@@ -108,7 +113,9 @@ be **dedicated phones, factory-reset and used for nothing else**: the app become
 * The **camera relay**, on by default, holds the look-ahead as compressed video rather than OBS holding it as pictures:
   six 4K cameras took OBS from 11.0 GB of memory to 2.6 GB. It can also keep each camera's own file of a recording,
   and (new, being tried) hold each camera from when its pictures were taken, so a moment of slow Wi-Fi costs a held
-  picture rather than leaving a camera behind the others.
+  picture rather than leaving a camera behind the others. Each time a camera's stream ends, the relay and the phone
+  both say when and why (new): whether the phone closed it or nothing came, with the connection's round trip and
+  losses just before, so a stream that keeps dropping can be traced to the network or the phone.
 * The control connection is **encrypted and pinned** to the manager's certificate. Phones find the manager by its
   address or by a name on the local network.
 * Each camera's **stream is encrypted** with a passphrase of its own, which the manager hands to its phone over that
@@ -124,6 +131,10 @@ The dashboard is grouped by when things are needed: **Show** (Show, Recipe in Co
 Stage Shots, Temperatures), **Set up** (Stage layout, Director, Sound, Colour, People), **Library** (Recordings) and **Administration** (System).
 The show's state (ready, on air, recording) stays in view at the foot of the side bar.
 If the manager stops answering, a banner says so and the state is greyed, so the page never passes old news off as current.
+
+**Get ready** starts and lines up everything in one press, short of recording or going live: OBS, the scenes, every
+phone, and sound and picture from the stage beacon. A phone that is off, or has to be armed by hand, is named, and the
+others go on without it.
 
 One line answers the question that matters before doors open: **is everything ready?** It is worked out continuously
 from the computer (OBS, memory, processor, recording space, the camera network, the relay, the model) and from every
@@ -209,6 +220,10 @@ let it **follow the speaker**, opening only the microphone that hears them best.
 fast or slow) and mixes them as one sound, keeping its pace when a phone loses some of its sound on the way. If OBS
 comes to play that mix late against the picture, the manager says so, with how late, and starts the mix afresh
 (by itself before the show; on one press during it). That check is new and not yet tried through a show.
+**If the phone carrying the sound stops** during a show, the manager moves the programme's sound to another phone that is
+streaming, within a few seconds, where the whole programme used to go silent until that phone came back. Every page
+says which phone took over, with a button to go back (new; tried with six phones while recording, not yet with a phone
+losing its Wi-Fi).
 **Lip sync** moves the sound against
 the picture, and **Calibrate sync** measures it for you: a phone or tablet flashes and beeps in front of the cameras,
 OBS records a few seconds of the programme, and each camera's sound is measured against its own picture and set to
@@ -223,8 +238,11 @@ manager finds it in both pictures and holds the network camera so the two show t
 the times stamped on the network camera's own NDI frames keep it there (new, and not yet tried through a show): the
 manager follows any change in its network's delay from one timing to the next, and its card says so. The
 beacon phones are managed from the dashboard: made a beacon or a camera again, tested, and watched for battery and heat.
-Tapped, a beacon shows a large running stopwatch instead, for a long test of the cameras facing it: every camera
-films the same time in every frame, so a dropped or held frame shows (new, not yet tried on a phone).
+Tapped, or started from the dashboard, a beacon shows a large running stopwatch instead, for a long test of the cameras
+facing it: every camera films the same time in every frame, so a dropped or held frame shows. Under the figures the
+same time is drawn as a band a computer reads from any recording, frame by frame, and a soft tick every ten seconds
+shows sound against picture all through the test; meanwhile the beacon reads every camera now and then without
+changing anything (new, tried on made-up recordings only, not yet on real cameras).
 Put the beacon on the room map and it can set a camera's lip sync from nothing, too, allowing for how far away it is.
 And with the programme mix it can set the mix's own timing before the show, with nobody back on stage: for about
 half a minute one camera is put on air and OBS records, then everything is put back (new: its first tries on real
@@ -538,6 +556,11 @@ once that is allowed for it. With a network camera, **Time the network cameras**
 the flashes both see. The Calibrate page at the PC follows along. A run left half-way (the page closed, the phone
 put away) is picked up where it was or ended from the phone, and never keeps the next one from starting.
 
+**Try things out without risking a show.** A **tester** account, at the manager PC, sees what an operator sees, and can
+change things only for the hours an administrator allows and while OBS is neither recording nor streaming, or only
+recording a test run the administrator confirmed. Every dashboard page says **testing mode** across the top, with a button to
+end it.
+
 **Before the show, one list says what is lined up.** The same page gathers what the manager already knows and says of
 each thing that it is ready, needs doing (and what to do) or cannot be told: first whether OBS itself is open and answering, with a **Start OBS** button when it is closed, so a closed OBS is never found out part way through a check (and an OBS that has frozen, answering but no longer drawing pictures, is said across the top of every page, with what to do: quit it and open it again); each camera's lip sync and whether
 anything has moved it since it was measured (the manager measures it again by itself from the room's sound, or at a button), the programme measured since its sound was last changed, the programme
@@ -580,7 +603,9 @@ placed by when its picture was taken and one delay behind real life, so a camera
 for a moment rather than falling behind, and records it beside OBS's recording to compare. Its programme carries the
 programme mix, placed by when the sound was taken on the same timeline as the picture, and a switch puts it on air:
 OBS then shows it as one source, picture and sound together, with the overlay above it, and OBS's own cameras are a
-click away as the fallback (not yet tried on air with the phones). The
+click away as the fallback (tried with six phones in recordings of a few minutes, not yet through a show). Each camera keeps its colour match there (its LUT
+applied on the graphics chip, as OBS applies it), and a camera whose pictures stop coming in time is taken off air by
+the director until they do. The
 stage beacon measures how far each phone's clock is from the others' (light reaches every camera at once) so the
 engine can put each one right.
 
@@ -692,6 +717,8 @@ Phones mounted out of reach have to keep going on their own:
   themselves, and the manager restarts any phone's stream that says it is streaming while nothing of it arrives
   (new; not yet tried with phones). With the cable out and the computer's Wi-Fi on the camera network, System ›
   Network offers the Wi-Fi with a button.
+* **A stream that is stopped and started comes back as it was**: at the phone's own zoom, and a stop is confirmed within
+  a second or two (tried on six phones).
 * **The camera Wi-Fi is rejoined** by an armed phone that loses it (a router restarted, say), without anyone touching it,
   and by a phone that is on it but cannot reach the manager (after roaming between a router's access points, say).
 * **Battery protection.** A phone charging all show from its Ethernet hub holds its battery short of full, which keeps
