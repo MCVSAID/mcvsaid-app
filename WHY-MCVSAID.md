@@ -239,6 +239,13 @@ the show, but recording while streaming runs most phones too hot without a coole
 After each recording the manager checks the edit and the sound against a camera's file and says if either is off. You
 can re-cut the AI's show instead of living with it.
 
+The programme itself can now be made by MCVSAID's own **programme engine** instead of OBS: it places every camera by
+the moment its picture was taken, so a camera whose Wi-Fi stalls freezes for a moment rather than falling behind, and
+it records the programme, lays the overlay on the live stream and streams it, with OBS closed or left open as the
+fallback. A supervisor starts it again within seconds if it stops, and a recording carries on in a second part. This
+is new: it has recorded with six phones and a PTZ camera for up to an hour and streamed to a test receiver for half an
+hour, but has not yet streamed to a real streaming service or been used at a show.
+
 ### 13. Private, local and consent-based
 
 Everything runs on one Mac or Linux computer, including the model, and nothing is sent to the project; MCVSAID goes online by itself only
@@ -305,7 +312,7 @@ December 2026.
 | Capability | MCVSAID | Switcher Studio | RECnGO | Blackmagic Camera | Mevo Studio | Virtual Video Director | YourDirectorAI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Android phones as cameras | Yes, as a managed fleet | Yes, as sources for an iPhone, iPad or Mac | Yes, with iPhones, up to 12 devices | Yes | No, Mevo cameras only | Needs its own switcher | Not stated |
-| Live switching | Yes, into OBS | Yes, by the operator | Yes, by the operator | Not by itself | Yes | Yes, in vMix, ATEM, OBS or TriCaster | Yes, in OBS, vMix and others |
+| Live switching | Yes, in its own programme engine or into OBS | Yes, by the operator | Yes, by the operator | Not by itself | Yes | Yes, in vMix, ATEM, OBS or TriCaster | Yes, in OBS, vMix and others |
 | Automatic shot choice | Vision model and rules | Not stated | Not stated | No | Auto-director | Who is speaking, from the microphones | Where one presenter is looking |
 | Sees the shot before it airs | Yes, look-ahead | No | Not stated | No | Not stated | No | Not stated |
 | Direction in plain language | Yes, Scene Chat, and shots called aloud, during the show | No | Not stated | No | No | Rules written in plain English beforehand | Not stated |
@@ -343,8 +350,9 @@ owners. Corrections are welcome at **hello@mcvsaid.com**.
   the DistroAV plugin). Controlling one and setting its colour have been tried only on a Tenveo VX30M-Ultra; the manager
   aiming it by itself while its own tracker runs doesn't work on the real camera yet, and the Director View hasn't
   been tried with a real PTZ camera and a phone side by side.
-- **Platforms.** Cameras are Android phones or network cameras that send NDI or SRT, output goes through OBS, and MCVSAID is
-  in private beta.
+- **Platforms.** Cameras are Android phones or network cameras that send NDI or SRT. Output goes through OBS, or through
+  MCVSAID's own programme engine, which is new: it has not yet streamed to a real streaming service or been used at a
+  show, so keep OBS set up as the fallback. A network camera over NDI, and face blur on the computer, still need OBS. MCVSAID is in private beta.
 
 ## Try it
 

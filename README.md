@@ -7,7 +7,8 @@ compares. **[Try the demo](https://demo.mcvsaid.com/)**: the real dashboard with
 The project's site is **[mcvsaid.com](https://mcvsaid.com)**.
 
 MCVSAID makes ordinary Android phones into remotely managed cameras for live music and events. Each phone streams
-its picture to [OBS](https://obsproject.com/) on a production computer. A manager on that computer keeps every feed in
+its picture to a production computer, where the programme is made either by [OBS](https://obsproject.com/) or (new)
+by MCVSAID's own programme engine, with OBS kept as the fallback. A manager on that computer keeps every feed in
 step, watches the health of every phone, matches their colours, and can choose the shots itself with a vision model
 running on the computer's own graphics. Cameras can be mounted out of reach: everything is done from a browser.
 **You choose the cameras:** any recent Android phone, from a used Galaxy S23 to a phone with a 10x lens, phones on
@@ -20,6 +21,12 @@ people recording themselves, where you define the framings yourself. And it runs
 production wants: none at all, a vision model on the computer itself, or that model plus recognition of consenting
 performers.
 
+**New: the programme without OBS.** The manager's own programme engine can now make, record and stream the
+programme itself, with the overlay laid on, every camera on a Monitor at the dashboard and the programme's sound to
+listen to there, and a supervisor that starts it again within seconds if it stops; OBS can stay closed, or open as the
+fallback. It has recorded with six phones and a PTZ camera for up to an hour, and streamed for half an hour to a test
+receiver on the same computer; it has not yet streamed to a real streaming service or been used at a show (see
+[Recordings](#recordings)).
 **New: Get ready, one press before a show.** It opens OBS, adds any camera scenes that are missing, starts every phone,
 lines up sound and picture from the [stage beacon](#live-music-worship-podcasts-panels-theatre-cooking), and lists what is left for a person. It starts no recording and no live
 stream, asks before the beacon makes its noise, and stops whenever you say. With six phones it took 80 seconds, and left
@@ -90,8 +97,8 @@ be **dedicated phones, factory-reset and used for nothing else**: the app become
  ┌──────────────┐  picture + sound (SRT)   ┌──────────────────────────────────┐
  │ Stage Left   │ ───────────────────────▶ │ camera relay: keeps each stream  │
  │ Stage Right  │                          ├──────────────────────────────────┤
- │ Drums  …     │                          │ OBS: one source per camera,      │──▶ recording,
- │              │  control (TLS, pinned)   │ full-screen and split scenes     │    live stream
+ │ Drums  …     │                          │ programme engine (or OBS): every │──▶ recording,
+ │              │  control (TLS, pinned)   │ camera, split screens, overlay   │    live stream
  │              │ ◀──────────────────────▶ ├──────────────────────────────────┤
  └──────────────┘                          │ MCVSAID manager                  │◀── browser on the
                                            │  · readiness and health          │    computer, a tablet,
@@ -427,7 +434,10 @@ it can pass over an empty or blurred shot before it airs. The director can also:
 
 * **zoom in on a performer and follow them**, leading a walker with room ahead, and never zooming in on nobody: empty
   pictures, boxes no person could fill and scenery the model keeps mistaking for a person are all refused;
-* use a camera's **telephoto lens** for tight shots, changing lens only while that camera is off air;
+* use a camera's **telephoto lens** for tight shots, changing lens only while that camera is off air, and keep it in
+  focus (new): a phone's telephoto can go soft on a still scene, or as the phone warms, so the phone focuses each time
+  the telephoto takes over, and the manager has it focus again as it warms, only while that camera is off air (both
+  tried on a Galaxy S23 and an S23+; not yet with the director choosing by itself through a show);
 * **cut to the camera the performer is looking at** (on a Mac, with Apple's Vision framework; off unless chosen);
 * **listen** to the programme sound to favour the camera on the instrument that is to the fore, or, once the mixing
   desk's channels are accepted at sound check, hear each instrument from its own channel (new);
@@ -600,10 +610,23 @@ From the camera files the programme can also be made again afterwards with every
 draws, not by when it reached the computer. The **programme engine** (new) does the same live: a service beside the
 manager makes a 4K programme of its own as the show goes, with the same cuts, splits and zooms as OBS, every camera
 placed by when its picture was taken and one delay behind real life, so a camera whose Wi-Fi stalls freezes in place
-for a moment rather than falling behind, and records it beside OBS's recording to compare. Its programme carries the
-programme mix, placed by when the sound was taken on the same timeline as the picture, and a switch puts it on air:
-OBS then shows it as one source, picture and sound together, with the overlay above it, and OBS's own cameras are a
-click away as the fallback (tried with six phones in recordings of a few minutes, not yet through a show). Each camera keeps its colour match there (its LUT
+for a moment rather than falling behind. Its programme carries the programme mix, placed by when the sound was taken
+on the same timeline as the picture, and a switch puts it on air, with OBS's own cameras a click away as the fallback.
+**Now it can do without OBS** (new): Record and Stop record the engine's own programme, a file named and filed as
+OBS's are, with its cut log, camera files and edit beside it; the live stream comes from the engine too, with the
+overlay drawn by the manager and laid on in the engine, a 1080p stream that connects again by itself if the line drops,
+and can go out through a network adapter of its own with a backup (a phone's hotspot, say). OBS can be closed, or left
+open and idle as a second fallback. The Operate page's **Monitor** takes the place of OBS's multiview: every camera
+in use as a small picture, the engine's own picture of the programme, and how the engine is doing (frames late or
+skipped, any camera frozen or missing, its recording and its stream); **Listen** plays the programme's sound in the
+browser with a level meter. The voice calls and the recipe's spoken cues hear the programme's sound straight from the
+engine, a second or so sooner than through OBS, with no loopback sound device to set up. If the engine stops, a
+supervisor starts it again within seconds: a recording carries on in a second part beside the first, missing only the
+few seconds it was down, a stream connects again, and every page says so meanwhile. So far it has recorded with six phones and
+a PTZ camera for about 45 minutes with OBS open but idle and 58 minutes with OBS closed, and streamed at 1080p for 34
+minutes to a test receiver on the same computer with no reconnects or dropped frames. It has never yet streamed to a
+real streaming service, and has not been used at a show; the Monitor and Listen are not yet tried with phones
+streaming. Each camera keeps its colour match there (its LUT
 applied on the graphics chip, as OBS applies it), and a camera whose pictures stop coming in time is taken off air by
 the director until they do. The
 stage beacon measures how far each phone's clock is from the others' (light reaches every camera at once) so the
@@ -664,8 +687,10 @@ on stage, hold the calibrate page up where it and a phone camera both see it: th
 from the flashes both saw.
 
 Give its card the address of the camera's own stream and, with camera files on, each programme recording comes with
-the network camera's own file beside the phones', kept as the camera sent it. A button on its card stops it being
-kept, and starts it again, as Stop stream does for a phone.
+the network camera's own file beside the phones', kept as the camera sent it. **Start stream** and **Stop stream** work
+on it as on a phone (new; tried on a Tenveo over SRT, not yet over NDI): on its card, on the Operate page and with
+every camera at once, and Get ready starts it. Stopped, nothing of it reaches the computer and the director leaves it
+out; its readiness says it is stopped rather than at fault.
 
 Where NDI does not keep steady time, as it may not over Wi-Fi, a camera that can send **SRT** can come in the way the
 phones do instead: chosen on its card, the camera calls the manager's camera relay, which passes its stream to OBS,
@@ -952,8 +977,8 @@ On a phone the main pages sit along the bottom, with More for the rest; a tablet
 
 ## The production computer
 
-Everything but the cameras runs on one computer: OBS, the manager, the camera relay and, if used, the shot-choosing
-model. It runs on **Linux or macOS**. These figures come from the two computers it has run on; check them on the one
+Everything but the cameras runs on one computer: the manager, the camera relay, the programme engine or OBS (or both)
+and, if used, the shot-choosing model. It runs on **Linux or macOS**. These figures come from the two computers it has run on; check them on the one
 that will run your show, with every camera streaming at its intended size for the length of a show.
 
 | | Mac (runs it live) | Linux workstation (built on) |
