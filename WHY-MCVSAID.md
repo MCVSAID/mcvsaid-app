@@ -243,8 +243,9 @@ The programme itself can now be made by MCVSAID's own **programme engine** inste
 the moment its picture was taken, so a camera whose Wi-Fi stalls freezes for a moment rather than falling behind, and
 it records the programme, lays the overlay on the live stream and streams it, with OBS closed or left open as the
 fallback. A supervisor starts it again within seconds if it stops, and a recording carries on in a second part. This
-is new: it has recorded with six phones and a PTZ camera for up to an hour and streamed to a test receiver for half an
-hour, but has not yet streamed to a real streaming service or been used at a show.
+is new: in a test it recorded six phones and a PTZ camera for three hours while streaming to a Twitch channel, and the
+stream never dropped, though the sound cut out for short moments (about ten seconds in all; the cause is since fixed, and
+tried in shorter runs). It has not been used at a show yet.
 
 ### 13. Private, local and consent-based
 
@@ -351,7 +352,7 @@ owners. Corrections are welcome at **hello@mcvsaid.com**.
   aiming it by itself while its own tracker runs doesn't work on the real camera yet, and the Director View hasn't
   been tried with a real PTZ camera and a phone side by side.
 - **Platforms.** Cameras are Android phones or network cameras that send NDI or SRT. Output goes through OBS, or through
-  MCVSAID's own programme engine, which is new: it has not yet streamed to a real streaming service or been used at a
+  MCVSAID's own programme engine, which is new: it has streamed to Twitch for three hours in a test, but not yet been used at a
   show, so keep OBS set up as the fallback. A network camera over NDI, and face blur on the computer, still need OBS. MCVSAID is in private beta.
 
 ## Try it

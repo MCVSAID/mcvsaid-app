@@ -24,8 +24,8 @@ performers.
 **New: the programme without OBS.** The manager's own programme engine can now make, record and stream the
 programme itself, with the overlay laid on, every camera on a Monitor at the dashboard and the programme's sound to
 listen to there, and a supervisor that starts it again within seconds if it stops; OBS can stay closed, or open as the
-fallback. It has recorded with six phones and a PTZ camera for up to an hour, and streamed for half an hour to a test
-receiver on the same computer; it has not yet streamed to a real streaming service or been used at a show (see
+fallback. In a test it recorded six phones and a PTZ camera for three hours while streaming to a Twitch channel, and the
+stream never dropped (its sound had short cuts, since fixed); it has not yet been used at a show (see
 [Recordings](#recordings)). A whole run can now be made with OBS never opened, the Show page's pictures included (not
 yet tried with cameras).
 **New: Get ready, one press before a show.** It opens OBS, adds any camera scenes that are missing, starts every phone,
@@ -641,7 +641,7 @@ overlay drawn by the manager and laid on in the engine, a 1080p stream that conn
 and can go out through a network adapter of its own with a backup (a phone's hotspot, say). It is set up on one page,
 **Live stream**: pick YouTube, Twitch, Facebook Live, Vimeo, Restream or any other RTMP address, paste the stream key,
 and choose a quality from 720p to 4K with a bitrate suggested for that service; the page says how much upload it needs
-and warns when a limit is passed (new, not yet tried with a real stream to those services). OBS can be closed, or left
+and warns when a limit is passed (the page is new, and no stream set up on it has gone out yet). OBS can be closed, or left
 open and idle as a second fallback. The Operate page's **Monitor** takes the place of OBS's multiview: every camera
 in use as a small picture, the engine's own picture of the programme, and how the engine is doing (frames late or
 skipped, any camera frozen or missing, its recording and its stream); **Listen** plays the programme's sound in the
@@ -650,8 +650,10 @@ engine, a second or so sooner than through OBS, with no loopback sound device to
 supervisor starts it again within seconds: a recording carries on in a second part beside the first, missing only the
 few seconds it was down, a stream connects again, and every page says so meanwhile. So far it has recorded with six phones and
 a PTZ camera for about 45 minutes with OBS open but idle and 58 minutes with OBS closed, and streamed at 1080p for 34
-minutes to a test receiver on the same computer with no reconnects or dropped frames. It has never yet streamed to a
-real streaming service, and has not been used at a show; the Monitor and Listen are not yet tried with phones
+minutes to a test receiver on the same computer with no reconnects or dropped frames. Then, with OBS closed, it recorded
+the same cameras for three hours while streaming to a Twitch channel at 1080p: no reconnects, and every picture arrived,
+but the sound cut out 32 times for a moment, about ten seconds in all, when one phone's Wi-Fi stalled. The cause is
+since fixed, and tried in recordings of up to 16 minutes, not yet over three hours. It has not been used at a show; the Monitor and Listen are not yet tried with phones
 streaming. A whole run can be made with OBS never opened (new, not yet tried with cameras): Get ready leaves it
 closed and sees that the engine is on air, the programme has its sound and takes in a camera that starts later, the
 director is shown pictures and can choose a network camera that comes through the relay, and the Show page shows the
