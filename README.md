@@ -26,12 +26,14 @@ programme itself, with the overlay laid on, every camera on a Monitor at the das
 listen to there, and a supervisor that starts it again within seconds if it stops; OBS can stay closed, or open as the
 fallback. It has recorded with six phones and a PTZ camera for up to an hour, and streamed for half an hour to a test
 receiver on the same computer; it has not yet streamed to a real streaming service or been used at a show (see
-[Recordings](#recordings)).
+[Recordings](#recordings)). A whole run can now be made with OBS never opened, the Show page's pictures included (not
+yet tried with cameras).
 **New: Get ready, one press before a show.** It opens OBS, adds any camera scenes that are missing, starts every phone,
 lines up sound and picture from the [stage beacon](#live-music-worship-podcasts-panels-theatre-cooking), and lists what is left for a person. It starts no recording and no live
 stream, asks before the beacon makes its noise, and stops whenever you say. With six phones it took 80 seconds, and left
-their pictures within a few thousandths of a second of each other (tried with the programme engine; the beacon's sound
-and colour steps are not yet tried this way).
+their pictures within a few thousandths of a second of each other (tried with the programme engine; the beacon's
+sound steps are not yet tried this way). It now matches the cameras' colours by itself as well, without asking, and
+leaves OBS closed when the programme engine makes the programme (both new, not yet tried with cameras).
 **New: a Director View camera for a PTZ.** A phone fixed right beside a network PTZ camera, showing the whole stage,
 is its **Director View camera**: whoever the director wants is found in that picture, and that is the way the PTZ
 should turn, however far back they stand (checked against simulated cameras, not yet a real pair). The same phone times the PTZ against
@@ -135,13 +137,16 @@ be **dedicated phones, factory-reset and used for nothing else**: the app become
 ![Show page: ready for a show, every camera streaming, the programme being recorded](docs/screenshots/01-show.png)
 
 The dashboard is grouped by when things are needed: **Show** (Show, Recipe in Cooking, Karaoke at karaoke night, Cameras, Operate, Teleprompter,
-Stage Shots, Temperatures), **Set up** (Stage layout, Director, Sound, Colour, People), **Library** (Recordings) and **Administration** (System).
+Stage Shots, Temperatures, Computer), **Set up** (Stage layout, Director, Sound, Live stream, Colour, People), **Library** (Recordings) and **Administration** (System).
 The show's state (ready, on air, recording) stays in view at the foot of the side bar.
 If the manager stops answering, a banner says so and the state is greyed, so the page never passes old news off as current.
 
 **Get ready** starts and lines up everything in one press, short of recording or going live: OBS, the scenes, every
-phone, and sound and picture from the stage beacon. A phone that is off, or has to be armed by hand, is named, and the
-others go on without it.
+phone, sound and picture from the stage beacon, and the cameras' colours. A phone that is off, or has to be armed by
+hand, is named, and the others go on without it. The colours are matched to one camera without a question being asked
+(not yet tried with cameras): on the colour chart standing by the stage beacon when every camera sees it, otherwise by
+the view the cameras share, so point them at the same view first; a camera whose match was not good enough keeps what
+it had and is named with why.
 
 One line answers the question that matters before doors open: **is everything ready?** It is worked out continuously
 from the computer (OBS, memory, processor, recording space, the camera network, the relay, the model) and from every
@@ -402,6 +407,14 @@ long it took to settle, and whether a change of mount or picture size helped. Ph
 listed beside them: the cooler's own temperature, its fan and its lights. (In the demonstration, Stage Left and Drums
 have one.)
 
+**And what the show costs the computer.** The **Computer** page does the same for the computer the manager runs on:
+its processor, graphics chip, memory and chip temperature as they are now, with a warning when macOS holds the
+processor back for heat, and each recording or streaming run drawn over its length, one run set beside another. Beside
+the cost is what it was spent on: how many cameras came in over SRT and over NDI, each camera's picture size, bitrate
+and link (round trip, packets lost), the programme's size and bitrates, the mixing desk's sound, what each of the
+show's programs took, and how many frames came late. So what a show of a given size needs is read from shows, not
+guessed. (New: seen so far with the demonstration's made-up show, not yet with a recording from real cameras.)
+
 ## AI assistance: none, Standard or Plus
 
 ![AI assistance: each step of the set-up, checked as it stands](docs/screenshots/17-ai-assistance.png)
@@ -584,6 +597,12 @@ camera's own white balance and exposure brought to the phone's first), and each 
 shown on the phone beside the one it is matched to, to keep or leave; it ends by asking where the
 programme's sound should come from: one camera, or every microphone joined in time.
 
+**A camera with a view of its own keeps its own colours.** An overhead camera over the drums, facing the other way
+from the rest, shares no view to be matched on. When a match finds such a camera, the manager names it, says what it
+saw and asks, with one button, whether to leave it out of colour matching; it never leaves one out by itself. Left out,
+it is not matched by the view again and no longer counts as needing a colour match, until someone puts it back from
+the Colour page. (New: not yet tried with cameras.)
+
 ## Recordings
 
 ![Recordings on the phones: copied over the network and verified, step by step](docs/screenshots/08-recordings-local.png)
@@ -603,6 +622,10 @@ camera relay), at no cost to the phones. Each programme recording then comes wit
 videographer can open in Resolve, Premiere or Final Cut and re-cut, and each camera's colour LUT. A network camera
 has its file too: the relay keeps the stream the camera itself serves, untouched. Camera files are a
 setting of their own, off until chosen, since they take disk space.
+Where the programme is recorded is chosen on the page, an external drive included. If that drive is unplugged, every
+page says so in red and Record waits until it is back or another folder is chosen; pulled out in the middle of a
+recording, it ends the recording only, and the programme and the live stream go on (new: tried with a disk image pulled
+out by force, not yet with a real drive during a show).
 **Record** and **Stop** wait for the programme, which runs a few seconds behind, so the file starts and ends with what
 was happening as they were pressed, and recipe steps are marked where the file shows them.
 From the camera files the programme can also be made again afterwards with every camera in step to within a frame
@@ -615,7 +638,10 @@ on the same timeline as the picture, and a switch puts it on air, with OBS's own
 **Now it can do without OBS** (new): Record and Stop record the engine's own programme, a file named and filed as
 OBS's are, with its cut log, camera files and edit beside it; the live stream comes from the engine too, with the
 overlay drawn by the manager and laid on in the engine, a 1080p stream that connects again by itself if the line drops,
-and can go out through a network adapter of its own with a backup (a phone's hotspot, say). OBS can be closed, or left
+and can go out through a network adapter of its own with a backup (a phone's hotspot, say). It is set up on one page,
+**Live stream**: pick YouTube, Twitch, Facebook Live, Vimeo, Restream or any other RTMP address, paste the stream key,
+and choose a quality from 720p to 4K with a bitrate suggested for that service; the page says how much upload it needs
+and warns when a limit is passed (new, not yet tried with a real stream to those services). OBS can be closed, or left
 open and idle as a second fallback. The Operate page's **Monitor** takes the place of OBS's multiview: every camera
 in use as a small picture, the engine's own picture of the programme, and how the engine is doing (frames late or
 skipped, any camera frozen or missing, its recording and its stream); **Listen** plays the programme's sound in the
@@ -626,7 +652,12 @@ few seconds it was down, a stream connects again, and every page says so meanwhi
 a PTZ camera for about 45 minutes with OBS open but idle and 58 minutes with OBS closed, and streamed at 1080p for 34
 minutes to a test receiver on the same computer with no reconnects or dropped frames. It has never yet streamed to a
 real streaming service, and has not been used at a show; the Monitor and Listen are not yet tried with phones
-streaming. Each camera keeps its colour match there (its LUT
+streaming. A whole run can be made with OBS never opened (new, not yet tried with cameras): Get ready leaves it
+closed and sees that the engine is on air, the programme has its sound and takes in a camera that starts later, the
+director is shown pictures and can choose a network camera that comes through the relay, and the Show page shows the
+engine's own picture of the programme and each camera's picture from the relay with its colour match on. If the engine
+is lost it comes back by itself rather than handing the programme to an OBS that is not there. Face blur in the
+programme and a network camera over NDI still need OBS. Each camera keeps its colour match there (its LUT
 applied on the graphics chip, as OBS applies it), and a camera whose pictures stop coming in time is taken off air by
 the director until they do. The
 stage beacon measures how far each phone's clock is from the others' (light reaches every camera at once) so the
