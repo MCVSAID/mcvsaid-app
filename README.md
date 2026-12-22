@@ -630,7 +630,8 @@ out by force, not yet with a real drive during a show).
 was happening as they were pressed, and recipe steps are marked where the file shows them.
 From the camera files the programme can also be made again afterwards with every camera in step to within a frame
 (`render-programme`): each camera's picture is placed by the moment the phone took it, read from the timing strip it
-draws, not by when it reached the computer. The **programme engine** (new) does the same live: a service beside the
+draws, not by when it reached the computer. That render is a clean master: the same cuts, splits, fades and zooms,
+network cameras included, without the overlay, from a recording made by OBS or by the engine. The **programme engine** (new) does the same live: a service beside the
 manager makes a 4K programme of its own as the show goes, with the same cuts, splits and zooms as OBS, every camera
 placed by when its picture was taken and one delay behind real life, so a camera whose Wi-Fi stalls freezes in place
 for a moment rather than falling behind. Its programme carries the programme mix, placed by when the sound was taken
