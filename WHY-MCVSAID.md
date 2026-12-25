@@ -1,77 +1,51 @@
 # Why MCVSAID
 
-**Choose the cameras the show needs. Press one button. Every camera starts recording, streaming, or both.**
+**Several cameras you choose, run from one computer, with an AI director if you want one.**
 
-MCVSAID, the MultiCam Video Stream AI Director, turns the cameras you choose into one managed, synced multi-camera
-rig: flagship Android phones for a few hundred dollars used, phones on low-cost gimbals, and network PTZ cameras
-with up to 30x optical zoom. You pick each camera for the shot and the budget rather than for one maker, and the same
-manager keeps them in time, matches their colour and cuts between them. One local computer runs MCVSAID,
-and an optional AI director can choose the shots by watching each moment before it airs. It needs no cloud service:
-the cameras, the director and the recordings stay on your own computer, and your footage goes only where you stream
-it. The beta is free.
+MCVSAID, the MultiCam Video Stream AI Director, runs Android phones and network PTZ cameras as one multi-camera setup.
+Phones on gimbals work too. One Mac or Linux computer keeps the cameras in step, helps match their colour, and records
+or streams the show. You cut between them by hand, or an optional AI director chooses the shots from a few seconds ahead.
+There is no cloud service: your footage stays on your computer unless you stream it. The beta is free.
 
-Most phone multicam tools stop once the feeds reach a switcher. Most auto-directors either choose shots from audio
-levels alone or work only with their own cameras. MCVSAID covers the whole chain, for phones and PTZ cameras
-together: setup, health, sync, colour, shot choice and edit-ready recordings. You can steer it at any step in plain language, or out loud. Put a phone on a
-low-cost gimbal and it becomes a camera you can aim from the dashboard, or one that follows a face by itself. Faces can
-be blurred on the phone itself, before any picture leaves it.
+If you only want the multi-camera part, without any AI, start with
+[the basics](https://mcvsaid.com/multi-camera-recording/).
 
-![The Show page: ready for a show, every camera streaming, the programme being recorded](docs/screenshots/01-show.png)
+It is a beta made by a small project. Much of it has been tried in tests and at a cooking show rather than at many
+events, and this page says so where that matters.
+
+![The Show page: every camera streaming, the programme being recorded](docs/screenshots/01-show.png)
 
 ## At a glance
 
-- **Multiple dedicated phones, one button:** every camera recording or streaming at once.
-- **No camera operators needed:** a handful of cameras and one computer can make a directed multicam show, run by
-  one person.
-- **Your choice of cameras:** Android phones, phones on gimbals and network PTZ cameras that send [NDI®](https://ndi.video/) or SRT, side by side
-  in one show. Change them as better ones get cheaper. See [Camera hardware](#camera-hardware-choose-your-cameras).
-- **Flagship phones at used prices:** a Galaxy S23 with a large sensor and a 3x zoom lens costs about $280 used, and
-  about $400 on a gimbal.
-- **Long zoom when you need it:** a 4K PTZ camera with 30x optical zoom, about $1,000, joins the phones over the
-  network.
-- **A Director View camera for a PTZ:** a phone fixed beside a network PTZ camera, showing the whole stage, tells the
-  manager which way to turn the PTZ for whoever it should follow, and gives it its timing and colour reference.
-- **Phones on gimbals become robotic cameras:** aimed from the dashboard, following a face or a named performer by
-  themselves, or sent to a saved spot when the host says "show the pot".
-- **Automation you can switch off mid-show:** tracking and the automatic zoom, for one camera or every camera at once.
-- **A map of any set:** a concert stage, a kitchen or a podcast table, made from a few photos, a floor plan or a
-  template, with the cameras placed against it.
-- **Faces blurred on the camera itself**, with the computer as a backup that catches the faces a phone misses.
-- **Voices that line up with mouths:** each camera's sound is measured against its picture and set to match, and
-  (new) checked again by itself from the room's sound or a stage beacon left on a stand.
-- **Lined up before doors open:** one list says what is ready, the stage beacon lines up what it can at one press
-  with nobody on stage, and the Pre-show calibration check walks one person, with one phone, to whatever is left.
-- **A teleprompter that listens:** the script on a tablet, the word being said lit as it is said.
-- **Karaoke night, run from the dashboard:** guests sign up from their phones, and the words go on a screen facing
-  the singer, lit as they are sung.
-- **An AI director that watches every camera before the audience does**, and takes notes in plain English.
-- **Mount the phones once.** Set them up, match their colour, update and fix them from a browser.
-- **Everyone logs in as themselves:** each person has a role, and an administrator can raise, lower or change it.
-- **Your show, your computer:** no cloud service is needed, and your footage goes only where you stream it. MCVSAID
-  goes online by itself only to check for updates, from GitHub; otherwise only to fetch what you ask for, such as an
-  AI model or a recipe page.
-- **The AI's cut is a starting point.** Keep each camera's own file and the edit, and re-cut the show yourself.
+- **Phones as dedicated cameras:** set up with a code, then started, stopped, updated and checked from a browser.
+- **A mix of cameras:** Android phones, phones on two models of gimbal, and network PTZ cameras that send
+  [NDI®](https://ndi.video/) or SRT. Gimbals and PTZ cameras are experimental.
+- **Shots by hand, by simple rules, or by an AI director** that looks a few seconds ahead and takes notes in plain words.
+- **Sync, sound and colour tools** for cameras that don't match on their own.
+- **Recordings for the edit:** a file per camera, the cuts as an EDL, every camera on one timeline and each camera's LUT, when you switch them on.
+- **Extras for some events:** recipes for cooking, a teleprompter, and sign-up and lyrics for karaoke.
+- **Your own computer:** MCVSAID goes online by itself only to check for updates, from GitHub; otherwise only to fetch
+  what you ask for, such as an AI model or a recipe page.
 
-## What MCVSAID does that others don't
+## What it does, in detail
 
-### 1. Dedicated phones, one button: every camera recording or streaming at once
+### 1. Dedicated phones, started together
 
-If all you want is several dedicated phones that start recording, streaming, or both at a single button press, MCVSAID is
-built for you. The Show page arms, starts and stops every camera together, and one readiness line tells you when all of
-them are good to go.
+You can use MCVSAID just to run several dedicated phones, with no AI. The Show page arms, starts and stops every camera
+together, and one readiness line tells you whether they are ready.
 
-Getting there is just as simple. A factory-reset phone taps its welcome screen six times, scans a code, installs the
+To add one, a factory-reset phone taps its welcome screen six times, scans a code, installs the
 signed app and joins the camera network, with no cable needed. From then on it is managed remotely: arm it, restart
-it, update it one camera at a time, and correct its clock. Each phone revives a frozen picture on its own, rejoins
-Wi-Fi, holds its battery short of full, and goes silent while armed. Other phone apps assume someone is holding the
-phone. With MCVSAID you mount the phones once and look after them from the dashboard.
+it, update it one camera at a time, and correct its clock. Each phone tries to revive a frozen picture on its own, rejoins
+Wi-Fi, holds its battery short of full where the phone allows it, and goes silent while armed. The aim is that you mount
+the phones once and look after them from the dashboard.
 
-### 2. A director that sees the shot before the audience does
+### 2. A director that looks a few seconds ahead
 
 A look-ahead holds the programme a few seconds behind real life. A vision model running on your own computer rates
-every camera from the phones' own pictures, so it can pass over an empty or blurred shot before it airs. In the demo, the model rated six cameras
-in about half a second, and every cut was seen 0.7 to 5 seconds before OBS showed it. Audio-only switchers react after
-the fact, and they can't tell an empty or blurry shot from a good one.
+every camera from the phones' own pictures, so it can usually pass over an empty or blurred shot before it airs. It takes about two seconds
+to rate six cameras during a show on the MacBook Pro we use, and it makes mistakes, so a person can take over at any
+time. It is off until you set it up.
 
 ![The Director page: how shots are chosen](docs/screenshots/06-director.png)
 
@@ -86,11 +60,11 @@ talks to their own cameras, and off where music or a congregation could set it o
 the computer, and nothing heard is sent anywhere or kept. A call only a phone heard waits for the computer to hear it
 too, and two cameras called in one breath cut to neither, so a misheard word doesn't cut the show. A host can also
 send a gimbal camera to a spot saved for it: "let's look at the pot now" turns and zooms it there, and "back to me"
-puts it back on the host as it was. We haven't found another auto-director that takes live direction in words.
+puts it back on the host as it was. Calls are sometimes misheard, so rehearse them.
 
 ![Scene Chat beside the Show page](docs/screenshots/24-scene-chat.png)
 
-### 4. Shot logic tuned to the kind of event
+### 4. Settings for the kind of event
 
 Live music, worship, podcasts, panels, theatre and cooking each have their own camera roles and pacing. Talk formats
 cut to whoever is speaking and allow for mic bleed, coughs and pauses. Cooking follows a loaded recipe step by step,
@@ -113,7 +87,8 @@ The director can crop in on a performer and follow them. It won't zoom in on an 
 a resolution you set, such as 1080p. It switches a phone to its telephoto lens only while that camera is off air. It
 favours the instrument that leads the mix, cuts to whoever a performer is looking at, and shows the crowd only when
 the crowd is lively and the stage is quiet. With a host it works at a host's pace: it cuts to them just before they
-turn to their camera, and after a short look goes back to the shot it left. One fixed phone does the work of an operator with a zoom lens.
+turn to their camera, and after a short look goes back to the shot it left. The zoom is a crop, so it
+costs some sharpness, and it doesn't replace a good operator.
 
 None of this is all or nothing. During the show an operator can switch tracking and the automatic zoom off and on, for
 one camera or for every camera at once, from the camera cards, the Show page, Stage Shots or the Operate page on a
@@ -122,7 +97,7 @@ are, and **Whole picture** puts back a camera's full frame at once.
 
 ![The Operate page: Tracking, Auto zoom and Whole picture for every camera, and the same switches on each camera's tile](docs/screenshots/28-operate.png)
 
-### 6. Robotic cameras for the price of a phone gimbal
+### 6. Phones on gimbals, aimed from the dashboard
 
 Put a camera phone on a **Hohem iSteady X3 or MT3** gimbal, a consumer gimbal costing from about $100, and
  the camera app drives it over Bluetooth, with no extra box or cable. Hold an arrow on the camera's card
@@ -140,7 +115,7 @@ operator can take over from a tablet with an Xbox controller or on-screen button
 
 ![Saved targets on a gimbal camera's card in Cooking: the pot and the chopping board, each one press away](docs/screenshots/29-gimbal-targets.png)
 
-### 7. Bring a PTZ camera: the Director View tells it where to look
+### 7. A network PTZ camera, and the Director View
 
 A network PTZ camera gives what a phone can't: one continuous optical zoom, 20x or 30x, from the back of a hall, power
 and picture over one Ethernet cable, and no battery or heat to mind. Any camera that sends **NDI** can be one of the
@@ -169,17 +144,16 @@ ignored an aim sent while its tracker was on), and the Director View with a real
 which has been checked against simulated cameras only. Other makers' cameras join over NDI; controlling them has not
 been tried.
 
-### 8. Faces blurred on the camera, before anything leaves it
+### 8. Face blur on the phone (experimental)
 
-For a camera that must never record or send an unblurred face, such as an audience camera, a church congregation or a
-school event, the phone itself finds and blurs every face before encoding. Its stream, OBS and every recording of that
-camera are blurred for good, and no unblurred copy exists anywhere. The production computer can act as a backup,
+For an audience camera, a church congregation or a school event, the phone itself can find and blur faces before
+encoding. The faces it finds are blurred for good in its stream and in every recording of that camera. It misses some, so
+don't use it where a face must never be shown. The production computer can act as a backup,
 watching the same camera a few seconds ahead of the programme and covering any face the phone missed, such as someone
 walking into shot. The phone reports what it blurred in each frame, so only the misses are added. On the computer
-alone, faces can be blurred in OBS for every face, everyone except consenting performers, or only chosen people. It's
-experimental, and we say so plainly: it can miss faces.
+alone, faces can be blurred in OBS for every face, everyone except consenting performers, or only chosen people.
 
-### 9. Heat treated as a first-class problem
+### 9. Watching the heat
 
 MCVSAID tracks each phone's temperature, its trend and a forecast against the planned show length. You can compare
 runs side by side. It also controls clip-on Black Shark coolers over Bluetooth, keeps their lights off and keeps their
@@ -208,7 +182,7 @@ operator's page is at `https://operate.mcvsaid.local`.
 
 ### 11. Sync, lip sync and colour matching across mixed cameras
 
-A hidden timing strip lines every phone's feed up to the frame; a network camera, which has none, is lined up by what
+A hidden timing strip lines the phones' pictures up, normally to within a frame or two on a good network; a network camera, which has none, is lined up by what
 its picture and a phone's both show, and the manager serves one clock on the camera network for it to keep.
 **Calibrate sync** lines the sound up too: hold a phone or
 tablet that flashes and beeps in front of the cameras, press Measure, and each camera's sound is set to match its own
@@ -233,18 +207,19 @@ are set. The camera relay cut OBS's memory use from 11.0 GB to 2.6 GB with six 4
 
 Record and Stop catch the moment you press them, even though the programme runs a few seconds behind. With camera files
 switched on, each programme recording comes with a file per camera, kept on the computer from the streams as they
-arrive, the cuts as an EDL for Resolve, Premiere or Final Cut, and each camera's LUT; a cooking show's steps come as
+arrive, the cuts as an EDL for Resolve or Premiere, every camera in time on one multicam timeline for Final Cut, Premiere
+or Resolve (new; not yet opened in those editors), and each camera's LUT; a cooking show's steps come as
 markers where the file shows them. Phones can also record a sharper copy of their own, copied over and verified after
 the show, but recording while streaming runs most phones too hot without a cooler, so try it on your phones first.
-After each recording the manager checks the edit and the sound against a camera's file and says if either is off. You
-can re-cut the AI's show instead of living with it.
+After each recording the manager checks the edit and the sound against a camera's file and says if either is off. So
+you can re-cut the show yourself.
 
-The programme itself can now be made by MCVSAID's own **programme engine** instead of OBS: it places every camera by
+The programme itself can also be made by MCVSAID's own **programme engine** instead of OBS: it places every camera by
 the moment its picture was taken, so a camera whose Wi-Fi stalls freezes for a moment rather than falling behind, and
 it records the programme, lays the overlay on the live stream and streams it, with OBS closed or left open as the
 fallback. A supervisor starts it again within seconds if it stops, and a recording carries on in a second part. This
 is new: in a test it recorded six phones and a PTZ camera for three hours while streaming to a Twitch channel, and the
-stream never dropped, though the sound cut out for short moments (about ten seconds in all; the cause is since fixed, and
+connection held, though the sound cut out for short moments (about ten seconds in all; the cause is since fixed, and
 tried in shorter runs). It has not been used at a show yet.
 
 ### 13. Private, local and consent-based
@@ -279,7 +254,7 @@ sharp 4K, carries its own zoom lenses, and two or three years after launch costs
 The director uses a phone's zoom lens for tight shots, changing lens only while that camera is off air, and crops in on
 the large main sensor between lenses. Put the phone on a **Hohem iSteady X3** (about $100–130; the cheaper X3 SE is a different model, not yet
 tried) or **MT3** (from about $330) and it pans and tilts like a PTZ camera, aimed from the dashboard, a tablet or an Xbox controller, or
-following a face by itself (see [6. Robotic cameras for the price of a phone gimbal](#6-robotic-cameras-for-the-price-of-a-phone-gimbal)).
+following a face by itself (see [6. Phones on gimbals, aimed from the dashboard](#6-phones-on-gimbals-aimed-from-the-dashboard)).
 
 **Network PTZ cameras.** Makers such as Tenveo and AVKANS now sell 4K PTZ cameras with a 1/1.8" sensor, 20x or 30x
 optical zoom, NDI and their own AI tracking for well under the price of the long-established brands.
@@ -288,7 +263,7 @@ optical zoom, NDI and their own AI tracking for well under the price of the long
 | --- | --- | --- | --- | --- |
 | Galaxy S23 on a Hohem iSteady X3 | about $400 | 1/1.56" (50 MP main), 4K at 30 fps | 3x lens and sensor crop | Tested |
 | Tenveo 4K 20x NDI PTZ camera | about $460 | 1/2.8", 4K at 30 fps | 20x optical, continuous | Not yet tried |
-| [Tenveo VX30M-Ultra](https://www.tenveo.com/products/tenveo-vx30m-ultra-4k60-ndi-ptz-camera-with-ai-auto-tracking-30x-optical-zoom-sdi-hdmi-usb3-0-poe-for-live-streaming-video-production), the camera MCVSAID is developed with | $999 | 1/1.8", 4K at 60 fps | 30x optical, continuous | Partly tested (see [7](#7-bring-a-ptz-camera-the-director-view-tells-it-where-to-look)) |
+| [Tenveo VX30M-Ultra](https://www.tenveo.com/products/tenveo-vx30m-ultra-4k60-ndi-ptz-camera-with-ai-auto-tracking-30x-optical-zoom-sdi-hdmi-usb3-0-poe-for-live-streaming-video-production), the camera MCVSAID is developed with | $999 | 1/1.8", 4K at 60 fps | 30x optical, continuous | Partly tested (see [7](#7-a-network-ptz-camera-and-the-director-view)) |
 | AVKANS AV-4K-30 | about $1,400 (list $1,900) | 1/1.8", 4K at 60 fps | 30x optical, continuous | Not yet tried |
 | OBSBOT Tail 2 | about $1,200–1,300 | 1/1.5", 4K at 60 fps | 5x optical | Not yet tried |
 | A 4K 12x PTZ camera from PTZOptics or Panasonic (Move 4K, AW-UE20) | about $1,600–2,000 | 1/2.5"–1/2.8" | 12x optical, continuous | Not yet tried |
@@ -315,13 +290,13 @@ December 2026.
 | Android phones as cameras | Yes, as a managed fleet | Yes, as sources for an iPhone, iPad or Mac | Yes, with iPhones, up to 12 devices | Yes | No, Mevo cameras only | Needs its own switcher | Not stated |
 | Live switching | Yes, in its own programme engine or into OBS | Yes, by the operator | Yes, by the operator | Not by itself | Yes | Yes, in vMix, ATEM, OBS or TriCaster | Yes, in OBS, vMix and others |
 | Automatic shot choice | Vision model and rules | Not stated | Not stated | No | Auto-director | Who is speaking, from the microphones | Where one presenter is looking |
-| Sees the shot before it airs | Yes, look-ahead | No | Not stated | No | Not stated | No | Not stated |
+| Sees the shot before it airs | Yes, a few seconds ahead, with the AI on | No | Not stated | No | Not stated | No | Not stated |
 | Direction in plain language | Yes, Scene Chat, and shots called aloud, during the show | No | Not stated | No | No | Rules written in plain English beforehand | Not stated |
-| Phones on gimbals, aimed and following | Yes, X3 and MT3, from the dashboard or by voice | No | Not stated | No | Not applicable | No | Not stated |
+| Phones on gimbals, aimed and following | Yes, X3 and MT3 only (experimental) | No | Not stated | No | Not applicable | No | Not stated |
 | Network (NDI) PTZ cameras beside the phones | Yes, kept in time and colour-matched (experimental) | Not stated | Not stated | No | No, Mevo cameras only | Yes, any camera the switcher takes | Not stated |
-| Faces blurred on the camera | Yes, with the computer as backup | No | Not stated | No | No | No | Not stated |
+| Faces blurred on the camera | Yes, experimental; can miss faces | No | Not stated | No | No | No | Not stated |
 | Event-specific modes | 7 modes, karaoke included, plus Creator Studio | No | Not stated | No | Not stated | Talk formats | One presenter |
-| Remote phone management and self-healing | Yes | No | Remote control, white balance and zoom | Remote settings | Not applicable | Not applicable | Not applicable |
+| Remote phone management | Yes | No | Remote control, white balance and zoom | Remote settings | Not applicable | Not applicable | Not applicable |
 | Heat forecasting and cooler control | Yes | No | Not stated | No | No | No | Not applicable |
 | Per-camera files, EDL and LUTs | Yes | Not stated | Per-device files | Per-phone files | Per-camera files | No | Not stated |
 | Where it runs, and the price | Your own Mac or Linux computer; free in beta | An iPhone, iPad or Mac; Studio plan $540 a year | The phones; free for 2 cameras, every feature $19.99 for 7 days | The phones; free | A phone or tablet; free app with a Pro plan | Your own computer; a licence from $69 | Your own Windows computer; paid, with a free demo |
@@ -357,7 +332,7 @@ owners. Corrections are welcome at **hello@mcvsaid.com**.
 
 ## Try it
 
-- **Demo:** the real dashboard with simulated cameras runs in your browser at
+- **Demo:** the dashboard with simulated cameras runs in your browser at
   [demo.mcvsaid.com](https://demo.mcvsaid.com/). Nothing is connected, and nothing you press leaves your browser.
 - **Join the beta:** email **beta@mcvsaid.com** with what you film and how often, the computer you'd run it on, and
   the phones and network you have.

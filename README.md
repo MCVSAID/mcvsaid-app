@@ -245,8 +245,9 @@ and sets it only when the measure is sure. They are on the **Sound** page, with 
 real cameras in November 2026 and not yet through a show: a **stage beacon**, a spare phone left on a stand facing the cameras, lets the manager check
 every camera's lip sync by itself, even during a show: two orbs glow softly on its screen and it hisses quietly for twenty
 seconds, a gentle "shhh" that swells in and dies away, nothing like a flash or a beep, and nothing goes on air. The
-same soft glow keeps a network (NDI) camera in time with the phones: every quarter of an hour, in a show too, the
-manager finds it in both pictures and holds the network camera so the two show the same moment together. In between,
+same soft glow keeps a network (NDI) camera in time with the phones: at each run, before the show or at a break, the
+manager finds it in both pictures and holds the network camera so the two show the same moment together (in a show it
+runs for this by itself only if you choose that). In between,
 the times stamped on the network camera's own NDI frames keep it there (new, and not yet tried through a show): the
 manager follows any change in its network's delay from one timing to the next, and its card says so. The
 beacon phones are managed from the dashboard: made a beacon or a camera again, tested, and watched for battery and heat.
@@ -488,7 +489,11 @@ Down the right of the Show and Stage Shots pages, **Scene Chat** feels like talk
 brief** says what holds all show; during it, type wishes as they come ("more focus on the keyboards", "less on the
 drums") and they go on top of the brief, newest first, for the model's next look. The director answers each at once
 ("More on the keyboards.") with a canned reply, so the chat never costs the model any time, and notes what came of it
-("Cut to Keys: rated best by the model."). A newer wish about the same thing replaces the older, four at most are in
+("Cut to Keys: rated best by the model."). A wish that names an instrument, the audience or a camera moves that camera's
+rating itself, so it changes the shots and is not only advice to the model, and never puts an empty or blocked shot on
+air. About a minute after it first moves a shot, the director asks **"Is this better?"**: *Better* keeps it, *Too much*
+halves it, *Undo* clears it. Type "cycle" or "mix it up" and it goes round the cameras worth showing until "stop
+cycling" (all new, tried in tests only, not yet at a show). A newer wish about the same thing replaces the older, four at most are in
 force, each lasts 15 minutes unless cleared, and "clear" goes back to the brief. **Again**, under a wish you sent
 earlier, sends it once more without retyping. And when you want two cameras side by side now, not when the model
 agrees, type "split Keys and Drum Cam" (or "split keys, drums and bass"): that one is a command, and the split is on air at once. A pair you want side by side
@@ -570,6 +575,11 @@ camera's distance from the reference camera on it and whether it has gone darker
 drifts is matched to the reference again (a network PTZ camera's own white balance and exposure first, before the
 show), never while it is on air. A cable or glare across the chart's greys is noticed and said, not fitted on.
 
+**A set of corrections for each light** (new; checked on recorded footage, not yet tried live). Name a **lighting setup**,
+"day", "lamp" or "stage wash", and each colour match is kept in the one in use; one press puts every camera on another's.
+When the light has moved away from the one the corrections were made in for a few minutes, the Colour and Show pages say so,
+and name the saved setup that fits better if there is one. It never switches by itself.
+
 **One person calibrates from the stage.** Give whoever sets up a **setup tech** account: it opens Set up ›
 **Calibrate**, and the Operate page's gimbal positions, and nothing else. They walk on stage with a phone, log in on the calibrate page and hold it up. **Calibrate
 sound** flashes and beeps while the manager measures every camera's lip sync; **Calibrate colour** shows a chart that
@@ -619,7 +629,10 @@ notice at the top carries the button it names.
 
 **On the computer.** The production computer can keep every camera's stream as it arrives (camera files, through the
 camera relay), at no cost to the phones. Each programme recording then comes with one file per camera, the cuts as an edit (EDL) a
-videographer can open in Resolve, Premiere or Final Cut and re-cut, and each camera's colour LUT. A network camera
+videographer can open in Resolve or Premiere and re-cut, and each camera's colour LUT. It also comes with **every camera
+in time on one timeline**, for anyone who would rather record now and cut later, with or without the AI: a multicam clip
+for Final Cut Pro with the show already switched in it, and a track for each camera with the live cut for Premiere Pro and
+DaVinci Resolve (new; checked on two real recordings, not yet opened in the three editors). A network camera
 has its file too: the relay keeps the stream the camera itself serves, untouched. Camera files are a
 setting of their own, off until chosen, since they take disk space.
 Where the programme is recorded is chosen on the page, an external drive included. If that drive is unplugged, every
@@ -788,6 +801,12 @@ Phones mounted out of reach have to keep going on their own:
 * **Something else using the computer.** The manager tells the show's own programs from everything else running on
   the computer, and says so when another logged-in user's programs, or other programs of your own, take a good share
   of the processor: which account, which program and how much, before the show and in the chat during it.
+* **Looking only as often as it needs to.** A phone following someone with its gimbal looks for them often while they move
+  and seldom while they stand framed: about 40% fewer looks on recorded footage, with people as well framed (new; not yet
+  run on a phone at a show).
+* **One decoder a camera.** The manager decodes each camera once for everything in it that looks at the picture: with
+  seven 4K phones replayed, about a third of the processor time and a sixth of the memory it took before (new; not yet
+  measured at a show).
 * **Stepping down for heat.** A phone that Android says is getting hot looks for faces less often while following,
   then sends its stream at a lower bitrate, without a break in the picture, and comes back to full a minute after it
   has cooled. Its own recording, if it makes one, stops first, as before, so the stream survives.
@@ -1058,7 +1077,8 @@ to approach 40 GB (that reading includes OBS's canvas and recording and whatever
 
 * Android 8 or later; tested on Pixel 3, 4a and 8, and Galaxy S20 FE, S23 and S23+. The latest version is under
   [Releases](../../releases).
-* 1080p, 1440p or 4K at 30 fps, H.264 with AAC sound, over SRT; recording on the phone alongside, where the phone stays
+* 1080p, 1440p or 4K at 30 fps, H.264 with AAC sound, over SRT, or HEVC on phones that can encode it, which takes about 40%
+  less of the Wi-Fi for the same picture (new, still on trial); recording on the phone alongside, where the phone stays
   cool enough.
 * Runs as the phone's device manager, so it can be armed, restarted, updated and have its clock set remotely, with the
   screen lock left on.
